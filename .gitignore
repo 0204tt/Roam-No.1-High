@@ -1,0 +1,10 @@
+/漫游一中.html
+/*.exe
+/gamebuild/desktop/build/
+/gamebuild/desktop/deps/
+/gamebuild/desktop/qa/
+/gamebuild/desktop/selftest/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
