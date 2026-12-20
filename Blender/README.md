@@ -27,6 +27,12 @@ $bl = "C:\Program Files\Blender Foundation\Blender 4.5\blender.exe"
 
 重新生成中文题字时需要系统楷体。校名轮廓已保存在 `assets/stone.json`，不必再次提取照片。常用入口：`core.py` 管几何与材质，`north.py` 和 `south.py` 管建筑，`sports.py` 管运动区，`flora.py` 管植被，`director.py` 管镜头与光照。
 
+## 外景与视频
+
+- 下载整个项目后，打开 [index.html](index.html) 浏览四组线框对照、校园导览和 [28 个定稿机位](renders/)。也可直接看 [16 秒航拍](Pingdu.mp4)。
+- [外景重建说明](外景重建.md) · [影像对位记录](comparison.md) · [初版外景检查记录](audit.json)。
+- [建模手记](making/README.md) 保留最初的片名《秋在一中》，记录游戏定名前的外景制作阶段。
+
 ## 纹理来源
 
 天空及地表来自 Poly Haven（CC0）：[Kloofendal 48d Partly Cloudy Pure Sky](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)、[Asphalt 02](https://polyhaven.com/a/asphalt_02)、[Brown Mud Leaves 01](https://polyhaven.com/a/brown_mud_leaves_01)、[Aerial Grass Rock](https://polyhaven.com/a/aerial_grass_rock)、[Concrete Wall 004](https://polyhaven.com/a/concrete_wall_004)、[Concrete Floor 02](https://polyhaven.com/a/concrete_floor_02)。

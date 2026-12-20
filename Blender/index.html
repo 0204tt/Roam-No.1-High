@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>漫游一中｜山东省平度第一中学 · 三维校园</title>
+<style>
+*{box-sizing:border-box}html{background:#f8f6f0;color:#1b2821;scroll-behavior:smooth;scroll-padding-top:26px}
+body{margin:0;font:15px/1.68 "Microsoft YaHei UI","PingFang SC",sans-serif}
+:root{--ink:#1a2b25;--accent:#a34222;--line:#d5d4c8;--dim:#5c665d;--paper:#f8f6f0;--serif:"Songti SC","STSong","SimSun","Noto Serif SC",serif;--sm:12px}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit}button,a{touch-action:manipulation}
+button{cursor:pointer;border:0;color:inherit;background:transparent;padding:0}
+a:focus-visible,button:focus-visible{outline:3px solid #dc9e52;outline-offset:5px}
+img,video{display:block;width:100%}svg{display:block}
+.wrap{width:min(93%,1510px);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:18px}
+.brand{display:flex;gap:13px;align-items:center}
+.brand svg{color:var(--accent);height:39px;width:43px}
+.brand b{display:block;font:600 21px var(--serif);letter-spacing:.065em}
+small,.eyebrow{font:500 var(--sm)/1.4 "Consolas","SFMono-Regular",monospace;letter-spacing:.1em}
+.brand small{font-size:10px;color:var(--dim);display:block;margin-top:3px}
+nav{display:flex;align-items:center;gap:clamp(19px,3vw,54px);font-size:14px;font-weight:500}
+nav a:hover,.textlink:hover{text-decoration:underline;text-underline-offset:5px}
+nav .download{padding:7px 16px;border:1px solid #8e9388;border-radius:24px}
+.hero{position:relative;background:#142019;color:white;isolation:isolate;overflow:hidden}
+.hero video{aspect-ratio:16/9;max-height:82svh;object-fit:cover;background:#121815}
+.hero.playing video{object-fit:contain}
+.shade{position:absolute;inset:0;background:linear-gradient(0deg,#0e1a15d9,#0c160d00 58%),linear-gradient(50deg,#07190c5c,transparent 53%);display:flex;align-items:end;justify-content:space-between;padding:clamp(28px,4.6vw,80px);gap:24px}
+.playing .shade{display:none}
+.eyebrow{color:var(--accent);font-weight:600}
+.hero .eyebrow{color:#fff;display:flex;align-items:center;gap:10px}
+.hero .eyebrow:before{content:"";width:26px;height:2px;background:#f8caaa}
+h1{font-size:clamp(45px,6.4vw,109px);letter-spacing:.07em;margin:14px 0}
+.hero p:not(.eyebrow){font-size:clamp(12px,1.2vw,18px);letter-spacing:.13em;color:#f2f1e8}
+.play{border-radius:50px;display:flex;gap:15px;align-items:center;background:#fdfaf0;color:var(--ink);padding:16px 27px;white-space:nowrap;font-weight:600}
+.play:hover{background:#f3d9c6}
+.play i{display:block;border:7px solid transparent;border-left:11px solid var(--accent);border-right:none}
+.track{display:flex;align-items:center;gap:22px;padding:16px 0;justify-content:space-between;border-bottom:1px solid var(--line)}
+.track button{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--dim)}
+.track button.active,.track button:hover{color:var(--accent)}
+.track small{font-size:11px;font-weight:600}
+.track a{font-size:12px;border-left:1px solid var(--line);padding-left:22px}
+section{margin:clamp(65px,8vw,130px) auto 0}
+.lead{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:26px}
+h2{font-size:clamp(30px,3vw,50px);letter-spacing:.065em;margin-top:9px}
+.lead>p,.side>p{max-width:34em;color:var(--dim)}
+.choices{display:flex;flex-wrap:wrap;gap:10px}
+.choices button{font-size:14px;line-height:1.45;border:1px solid var(--line);border-radius:55px;padding:8px 20px}
+.choices button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.choices button:hover{border-color:var(--ink)}
+.compare{position:relative;isolation:isolate;--split:49%;aspect-ratio:16/9;background:#22362f;overflow:hidden;user-select:none}
+.compare img,.compare input{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+#source{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.compare .bar{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:white;box-shadow:0 0 5px #0003}
+.bar:after{content:"‹   ›";white-space:pre;position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:100%;background:white;color:#293d34;text-align:center;font:500 23px/46px system-ui;box-shadow:0 2px 14px #0002}
+.compare input{opacity:0;cursor:ew-resize;margin:0;width:100%;touch-action:pan-y}
+.compare:focus-within .bar:after{outline:3px solid #cf7d53}
+.tag{position:absolute;font:500 12px/1 system-ui;letter-spacing:.12em;background:#131f1abc;color:white;padding:11px 15px;top:4%;left:2%}
+.tag.right{right:2%;left:auto}
+.meta{display:flex;justify-content:space-between;align-items:start;gap:14px;padding:15px 0;color:var(--dim);font-size:14px;border-bottom:1px solid var(--line)}
+.meta a{white-space:nowrap;color:var(--accent)}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(25px,5vw,94px);align-items:center}
+.map{position:relative;isolation:isolate}
+.map>img{aspect-ratio:1/1.08}
+.pin{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:clamp(25px,2.4vw,36px);aspect-ratio:1;border-radius:50%;font:600 12px Consolas,monospace;color:var(--ink);background:#fffdf4;border:2px solid white;box-shadow:0 2px 10px #0006}
+.pin:hover,.pin[aria-pressed=true]{color:#fff;background:var(--accent);z-index:2;outline:4px solid #fffb}
+.side h3{margin:17px 0 10px;font-size:clamp(23px,2.1vw,37px)}
+#place{display:block;background:var(--ink);width:100%;position:relative;margin-top:25px}
+#place img{aspect-ratio:16/9;object-fit:cover}
+#place:after,.card .expand{position:absolute;right:12px;bottom:12px;color:white;background:#141d17be;font:18px/32px system-ui;width:32px;border-radius:40px;text-align:center}
+#place:after{content:'↗'}
+.jump{display:flex;gap:19px;align-items:center;color:var(--dim)}
+.jump button{font-size:20px;line-height:1}.jump button:hover{color:var(--accent)}
+#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px}
+.card{text-align:left;min-width:0}
+.thumb{position:relative;display:block;overflow:hidden;background:#e4e0d5}
+.thumb img{transition:transform .4s;aspect-ratio:16/9;object-fit:cover}
+.card:hover img{transform:scale(1.025)}
+.card .expand{opacity:0;transition:opacity .25s}.card:hover .expand,.card:focus-visible .expand{opacity:1}
+.info{display:flex;justify-content:space-between;align-items:center;margin-top:11px;gap:10px}
+.info span{font-weight:500}
+.info small{color:var(--dim)}
+.info span small{color:var(--accent);margin-right:11px}
+footer{margin-top:100px;background:var(--ink);color:#f0ecd9;padding:50px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px}
+footer h3{font-size:26px;margin-bottom:13px}
+footer p{max-width:650px;color:#ced6cf;font-size:14px}footer a{display:inline-block;border-bottom:1px solid #bdc8bf;margin:4px 0 4px 28px}
+dialog{padding:0;border:0;background:#131914;color:white;width:min(94vw,1900px);max-width:96vw;max-height:96dvh}
+dialog::backdrop{background:#080e0bde}
+dialog img{object-fit:contain;width:100%;height:min(73vh,56vw);max-height:76svh;background:#0e120f}
+.modalrow{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:15px 21px}
+.modalrow p{font-family:var(--serif);font-size:20px}
+.modalrow button{font-size:24px;line-height:1.2}
+.modalrow a{color:#e8d1b5}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:900px){.lead{flex-direction:column;align-items:start}.brand b{font-size:18px}.brand small{display:none}.brand svg{height:32px;width:34px}header{padding:15px 0}nav .download{display:none}nav{font-size:13px}.track{gap:10px}.track button{display:grid;gap:2px;justify-items:start;font-size:12px}.track a{padding-left:10px}#cards{grid-template-columns:repeat(2,minmax(0,1fr))}.mapgrid{gap:25px}.mapgrid p{font-size:13px}footer .wrap{display:block}footer a{margin:25px 20px 0 0}}
+@media(max-width:640px){:root{--sm:10px}.wrap{width:92%}nav{gap:14px}nav a:first-child{display:none}.brand{gap:6px}.brand b{font-size:16px;letter-spacing:0}.brand svg{width:29px}header{gap:0}.hero:not(.playing) video{aspect-ratio:1/1.21}.hero.playing video{min-height:220px}.shade{flex-direction:column;align-items:start;justify-content:flex-end;gap:18px;padding:22px;background:linear-gradient(0deg,#09140ff0,#0a130900 85%)}.play{padding:12px 19px;gap:9px;font-size:12px}.play i{border-width:6px 0 6px 9px}h1{font-size:42px;margin:7px 0}.track{gap:7px}.track small{letter-spacing:0;font-size:9px}.track a{display:none}section{margin-top:59px}.lead{margin-bottom:17px;gap:14px}.lead>p{font-size:13px}.choices{gap:5px}.choices button{font-size:12px;padding:6px 10px}.tag{font-size:10px;padding:8px}.bar:after{font:500 14px/32px system-ui;width:32px;height:32px}.meta{font-size:12px}.mapgrid{grid-template-columns:1fr;gap:22px}.side h3{margin:8px 0}#place{margin-top:16px}.pin{width:26px;font-size:10px}#cards{gap:20px 10px}.info{margin-top:6px;font-size:12px}.info>small{display:none}.info span small{margin-right:5px}.modalrow p{font-size:16px}dialog img{height:auto;max-height:71svh}footer{margin-top:60px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.thumb img{transition:none}}
+</style>
+<body>
+<div class="wrap">
+<header id="top">
+<a href="#top" class="brand"><svg viewBox="0 0 46 44" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M1 38h44M2 34V22l5-5h10m12-1h10l5 5v13M17 34V11h12v23M15 11l8-8 8 8zM20 15h6v5h-6zm3 8v11M5 22h10M6 25v3m4-3v3m4-3v3m17-7h12m-11 4v3m4-3v3m4-3v3M6 31v3m4-3v3m4-3v3m18-3v3m4-3v3m4-3v3"/></svg><span><b>山东省平度第一中学</b><small>PINGDU NO. 1 HIGH SCHOOL</small></span></a>
+<nav><a href="#compare">线框对照</a><a href="#atlas">校园导览</a><a href="#gallery">全景图集</a><a href="https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Pingdu_Campus.blend" download class="download">Blender 工程 ↓</a></nav>
+</header>
+<main>
+<div class="hero" id="hero">
+<video id="movie" src="Pingdu.mp4" playsinline preload="metadata" poster="preview/large_01.jpg" aria-label="从南门到东湖的十六秒无声漫游"></video>
+<div class="shade">
+<div><p class="eyebrow">平度 · 山东 &nbsp; / &nbsp; 三维校园</p><h1>漫游一中</h1><p>从南门的校名石，到东湖的水杉</p></div>
+<button class="play" id="play"><i aria-hidden="true"></i> 播放漫游 <small>00:16</small></button>
+</div></div>
+<div class="track" id="track">
+<button data-t="0"><small>00:00</small>南门</button>
+<button data-t="3"><small>00:03</small>中心广场</button>
+<button data-t="6.17"><small>00:06</small>水面</button>
+<button data-t="9.34"><small>00:09</small>东南航拍</button>
+<button data-t="12.67"><small>00:12</small>全景</button>
+<a href="Pingdu.mp4" download>保存短片 ↓</a></div>
+<section id="compare">
+<div class="lead"><div><div class="eyebrow">01 &nbsp;/&nbsp; 线框对照</div><h2>从线框到成片</h2></div><div class="choices" id="sets"></div></div>
+<div class="compare" id="split">
+<img id="built" alt="模型渲染图" src="preview/large_03.jpg">
+<img id="source" alt="模型线框" src="making/shots/wire03.png" style="object-position:center 50%">
+<div class="tag">模型线框</div><div class="tag right">模型渲染</div><div class="bar"></div>
+<input type="range" min="0" max="100" value="49" id="divider" aria-label="拖动对照线框和渲染结果">
+</div>
+<div class="meta"><p id="hint" aria-live="polite"></p><a id="orig" href="making/shots/wire03.png" target="_blank" rel="noopener">查看线框 ↗</a></div>
+</section>
+<section id="atlas"><div class="lead"><div><div class="eyebrow">02 &nbsp;/&nbsp; 正射导览</div><h2>走进校园</h2></div><p>选择总图上的编号，切换地点。标记指向画面中的景物，不代表拍摄位置。总图上方为北。</p></div>
+<div class="mapgrid">
+<figure class="map" id="map"><img src="preview/large_10.jpg" loading="lazy" alt="校园模型正射俯瞰图"></figure>
+<div class="side"><div class="eyebrow" id="index"></div><h3 id="placeName"></h3><p id="note"></p>
+<button id="place" aria-label="放大当前地点的渲染图"><img alt="" id="photo" src="preview/large_06.jpg" loading="lazy"></button>
+<div class="meta"><div class="jump"><button id="prevsite" aria-label="上一地点">←</button><button id="nextsite" aria-label="下一地点">→</button></div><a href="renders/Final_10.png" target="_blank" rel="noopener">打开正射大图 ↗</a></div>
+</div></div></section>
+<section id="gallery"><div class="lead"><div><div class="eyebrow">03 &nbsp;/&nbsp; 28 个机位</div><h2>校园图集</h2></div><div class="choices" id="filters"></div></div>
+<div id="cards"></div></section>
+</main></div>
+<footer><div class="wrap"><div><h3>关于这次重建</h3>
+<p>依据校园视频、细节照和带比例尺的俯视图，用 Blender 搭建的秋季校园外景。楼高和进深来自影像估算，林木、人物、雕像与周边街区有补绘。对照图展示同一视角的模型线框和渲染结果。</p></div>
+<div><a href="https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Pingdu_Campus.blend" download>工程文件 ↓</a><a href="comparison.md" target="_blank">对位记录 ↗</a><a href="外景重建.md" target="_blank">建模说明 ↗</a><a href="#top">返回顶部 ↑</a></div></div></footer>
+<dialog id="zoom"><div class="modalrow"><p id="caption"></p><button id="close" aria-label="关闭">×</button></div>
+<img id="big" alt="高清渲染图"><div class="modalrow"><button id="prev" aria-label="上一张">←</button>
+<a target="_blank" rel="noopener" id="full">查看原尺寸 ↗</a><button id="next" aria-label="下一张">→</button></div></dialog>
+<script>
+
+'use strict';
+const $=id=>document.getElementById(id), two=i=>String(i).padStart(2,'0'), preview=i=>'preview/large_'+two(i)+'.jpg', high=i=>'renders/Final_'+two(i)+'.png';
+const video=$('movie'),track=[...document.querySelectorAll('#track button')];
+function play(t=0){
+  $('hero').classList.add('playing');video.controls=true;
+  if(video.readyState>=1)video.currentTime=t;
+  else video.addEventListener('loadedmetadata',()=>video.currentTime=t,{once:true});
+  video.play().catch(()=> {video.controls=true});
+}
+$('play').onclick=()=>play();track.forEach(b=>b.onclick=()=>play(Number(b.dataset.t)));
+video.ontimeupdate=()=>{let active=0;track.forEach((b,k)=>{if(video.currentTime>=Number(b.dataset.t)-.01)active=k});track.forEach((b,k)=>b.classList.toggle('active',active===k))};
+video.onended=()=>{video.controls=false;video.load();$('hero').classList.remove('playing');track.forEach(b=>b.classList.remove('active'))};
+const matches=[
+ ['校名石',3,50,'拖动竖线，对照校名石、旗台和远处白塔。红字用照片轮廓挤出，告示牌的内容为示意。'],
+ ['南门中轴',1,50,'校门、五星花坛、椭圆水池和塔楼构成纵深参照。注意前后两排屋顶的高差。'],
+ ['东南湖岸',28,50,'沿着三栋错落的教学楼向右看，水杉尽头是天窗、银色雨棚和扇形亲水台阶。'],
+ ['校园总图',10,50,'从操场的跑道看到水杉路，拖动分隔线，看看校园从几何轮廓到铺上色彩的变化。']
+];
+function buttons(holder,items,cb){
+ const els=items.map((title,i)=>{
+  const b=document.createElement('button');b.textContent=title;
+  b.onclick=()=>{els.forEach((btn,k)=>btn.setAttribute('aria-pressed',String(i===k)));cb(i)};
+  $(holder).append(b);return b;
+ });
+ els[0].click()
+}
+const divider=$('divider');
+divider.oninput=()=>$('split').style.setProperty('--split',divider.value+'%');
+buttons('sets',matches.map(r=>r[0]),i=>{
+ const [name,cam,pos,hint]=matches[i];
+ $('source').style.objectPosition='center '+pos+'%';$('source').src=$('orig').href='making/shots/wire'+two(cam)+'.png';
+ $('built').src=preview(cam);$('hint').textContent=hint;
+ $('source').alt=name+' · 模型线框';$('built').alt=name+' · 模型渲染';divider.value=49;divider.oninput()
+});
+const names=['','南门中轴','东南斜俯','校名石','中心广场','白塔与玻璃竖窗','东湖与乌篷船','西看台','旧校门庭院','水杉路','校园正射总图','教学楼侧光','西苑回望','树阵广场','湖畔西望','艺术楼雨棚','老校舍门廊','旗台与花坛','三孔石桥','仰望白塔','湖上临风','运动场午后','教学楼连廊','校园全景','馨园月洞门','北苑花径','东园座像','纪念广场','东南湖岸'];
+const places=[
+ [3,50.7,91.1,'从南向北，校名石、旗台、水池雕塑依次展开。两侧门房按圆弧玻璃分格建模。'],
+ [4,50.7,74.7,'水面外侧有浅色铺石和四组卷纹绿篱。顺着水池看过去，三栋教学楼向东逐渐后退。'],
+ [22,46,63.7,'立面上有挑檐托齿、窗台、空调室外机与连廊。远处楼顶能看见成组太阳能板。'],
+ [13,47,56.5,'教学楼北侧的方形树池错开布置，沿树阵南缘设置了一排有小坡顶的宣传橱窗。'],
+ [5,41.8,43.5,'砖墙和浅色塔身之间嵌着一条蓝绿色玻璃带。上方是分格窗、挑出的檐口与红色尖顶。'],
+ [21,23.2,25.2,'八道环形跑道围合足球场。看台顶盖有连续折线，场内布置了跑步和练球的远景人物。'],
+ [25,52,32.9,'参照视频中的垂直俯拍，重做了扇形花坛和环绕树阵。两种颜色的植物间留有放射状铺装。'],
+ [8,86.3,28.4,'沿弧墙与门柱之间的中轴望去，纪念碑、拱形门廊和上方的五角星依次对齐。'],
+ [15,86.4,54.6,'宽雨棚下是玻璃入口，旁边的砖塔顶部装有音符格栅。高处的圆顶从航拍机位更容易看到。'],
+ [6,86.3,77.3,'东岸系着乌篷船，西岸是木栈道。湖面保留了细小涟漪，树影和艺术楼的倒影由光线追踪生成。'],
+ [9,79.7,72.3,'水杉沿路两侧种植，树干下方有白刷。抬头是秋天的橙褐色枝叶，脚下散落着薄叶。'],
+ [24,23.2,77.7,'从“馨园”题名石后望去，月洞门上方的瓦脊随门洞起伏。门后亭子的位置依据影像推定。']
+];
+let spot=9;
+const pins=places.map(([cam,x,y],i)=>{
+ const b=document.createElement('button');b.className='pin';b.style.setProperty('--x',x+'%');b.style.setProperty('--y',y+'%');
+ b.textContent=two(i+1);b.title=names[cam];b.setAttribute('aria-label',two(i+1)+' '+names[cam]);b.onclick=()=>showPlace(i);$('map').append(b);return b
+});
+function showPlace(i){
+ spot=(i+places.length)%places.length;
+ const [cam,x,y,note]=places[spot];
+ $('photo').src=preview(cam);$('photo').alt=names[cam];$('placeName').textContent=names[cam];$('note').textContent=note;
+ $('index').textContent='地点 '+two(spot+1)+' / '+places.length+'　·　机位 '+two(cam);
+ pins.forEach((p,k)=>p.setAttribute('aria-pressed',String(k===spot)));
+}
+showPlace(spot);
+$('prevsite').onclick=()=>showPlace(spot-1);$('nextsite').onclick=()=>showPlace(spot+1);
+$('place').onclick=()=>zoom(places[spot][0],places.map(p=>p[0]));
+const groups=[[1,28,23,2,12,14,20,10],[3,4,17,22,11,13,5,19,15],[6,9,18,24,25,26,27,8,16],[21,7]];
+const all=[1,3,6,28,4,9,5,15,21,8,24,22,23,18,11,12,2,13,25,17,7,14,16,19,20,26,27,10];
+let active=all;
+let series=all,cur=0;
+function zoom(cam,list=active){
+ series=list;cur=series.indexOf(cam);loadLarge();
+ if(!$('zoom').open)$('zoom').showModal()
+}
+function loadLarge(){
+ const id=series[cur];$('caption').textContent=two(id)+'　'+names[id];
+ $('big').src=preview(id);$('big').alt=names[id];$('full').href=high(id);
+ $('full').textContent='查看 '+res(id)+' 原图 ↗'
+}
+const res=i=>i===10?'3200 × 3456':[1,3,6,28].includes(i)?'3840 × 2160':'2560 × 1440';
+function move(d){cur=(cur+series.length+d)%series.length;loadLarge()}
+$('next').onclick=()=>move(1);$('prev').onclick=()=>move(-1);$('close').onclick=()=>$('zoom').close();
+$('zoom').addEventListener('click',e=>{if(e.target===$('zoom'))$('zoom').close()});
+$('zoom').addEventListener('keydown',e=>{
+ if(e.key==='ArrowRight'){e.preventDefault();move(1)}
+ if(e.key==='ArrowLeft'){e.preventDefault();move(-1)}
+});
+buttons('filters',['全部','航拍','建筑','园林与校史','运动场'],i=>{
+ active=i===0?all:groups[i-1];
+ $('cards').replaceChildren();
+ for(const id of active){
+  const b=document.createElement('button');b.className='card';b.onclick=()=>zoom(id);
+  const key=two(id),label=id===10?'正射':res(id).startsWith('3840')?'4K':'QHD';
+  b.innerHTML='<span class="thumb"><img loading="lazy" src="preview/small_'+key+'.jpg" alt=""><span class="expand" aria-hidden="true">↗</span></span><span class="info"><span><small>'+key+'</small>'+names[id]+'</span><small>'+label+'</small></span>';
+  $('cards').append(b)
+ }
+});
+</script>
+</body></html>

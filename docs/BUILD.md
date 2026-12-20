@@ -40,8 +40,11 @@ python gamebuild/desktop/build.py
 - `Walk/rooms.js`、`desks.js`、`dining.js` 等：室内场景。
 - `gamebuild/desktop/`：Windows 外壳、构建脚本和应用图标。
 - `docs/images/`：README 使用的校徽和游戏截图。
+- [Blender/](../Blender/README.md)：四个可编辑工程、共享贴图、Python 建模脚本、图集与建模手记。
+- [gamebuild/](../gamebuild/README.md)：场景导出、导航烘焙、图集和角色生成、画面测试等开发工具。
+- [漫游一中预览/](../漫游一中预览/)：实机截图、各版对照与开场航拍。
 
-仓库包含运行游戏所需的场景数据，不含 Blender 工作工程、原始拍摄资料和个人存档。
+游戏运行使用 `Walk/` 的场景数据。改动 Blender 模型后要先重新导出相关数据，再打包游戏。开发脚本保留了制作时的版本差异；从仓库得到当前成品只需上方的打包步骤，不必重新建模。仓库不含私人参考照片、原始拍摄视频、个人存档和本机依赖缓存。
 
 ## 第三方组件
 

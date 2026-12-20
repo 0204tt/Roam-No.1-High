@@ -7,8 +7,10 @@
 <p align="center"><strong>还原母校平度一中，带你以第一/三人称走进校园</strong></p>
 
 <p align="center">
-  <a href="https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Roam-No.1-High-v1.0.0-win-x64.exe"><strong>Windows 版（EXE）</strong></a>　·　<a href="https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Roam-No.1-High-v1.0.0.html"><strong>离线网页版（HTML）</strong></a>　·　<a href="https://github.com/0204tt/Roam-No.1-High/archive/refs/heads/main.zip">完整项目（ZIP）</a>　·　<a href="https://github.com/0204tt/Roam-No.1-High/releases/tag/v1.0.0">v1.0.0 发行说明</a>
+  <a href="https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Roam-No.1-High-v1.0.0-win-x64.exe"><strong>Windows 版（EXE）</strong></a>　·　<a href="https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Roam-No.1-High-v1.0.0.html"><strong>离线网页版（HTML）</strong></a>　·　<a href="https://github.com/0204tt/Roam-No.1-High/archive/refs/heads/main.zip">主分支整包（ZIP）</a>　·　<a href="https://github.com/0204tt/Roam-No.1-High/releases/tag/v1.0.0">v1.0.0 发行说明</a>
 </p>
+
+<p align="center"><a href="Blender/README.md">Blender 工程</a>　·　<a href="漫游一中预览/">实机截图与开场航拍</a>　·　<a href="Blender/making/README.md">建模手记</a>　·　<a href="https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Roam-No.1-High-v1.0.0-Production.zip">制作素材包（ZIP）</a></p>
 
 ![《漫游一中》开场画面：从空中俯瞰平度一中](docs/images/campus.png)
 
@@ -42,7 +44,7 @@
 
 ## 怎么开始？
 
-只想玩，下载上方的 EXE 或 HTML，任选一个即可。想连源码一起保存，点「完整项目（ZIP）」或 **Code → Download ZIP**，解压后打开根目录里的 `漫游一中.exe` 或 `漫游一中.html`，无需重新打包。
+只想玩，下载上方的 EXE 或 HTML，任选一个即可。想连源码一起保存，点「主分支整包（ZIP）」或 **Code → Download ZIP**，解压后打开根目录里的 `漫游一中.exe` 或 `漫游一中.html`，无需重新打包。
 
 | 版本 | 打开方式 |
 | --- | --- |
@@ -69,6 +71,19 @@
 从 **南门** 出发，走过 **五星花坛**，到 **涌泉广场** 东侧。按 `T` 把时间调到 **17:18**，朝雕塑望过去，夕阳正好落在它旁边。再把滑块拖到 **17:42**，看看树梢和水面上的光。
 
 ![17:42，涌泉广场的夕阳映在水面上](docs/images/sunset.png)
+
+## 工程与制作资料
+
+**改校园看 [Pingdu_Walk_v7.blend](https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Pingdu_Walk_v7.blend)，改教室看 [一中教室.blend](https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Pingdu_Classroom.blend)。** 这两个直链下载的是内嵌贴图版。如果使用主分支整包，请保留 `Blender/assets/`，三份校园模型共用其中的贴图。
+
+| 想看什么 | 从这里开始 |
+| --- | --- |
+| 四份可编辑工程 | [Blender 工程目录](Blender/) · [模型区别与打开方法](Blender/README.md) · [建模脚本](Blender/src/) |
+| 外景是怎么做的 | [建模手记 1080p](https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Pingdu_MakingOf.mp4) · [720p](Blender/Pingdu_MakingOf_720p.mp4) · [配乐、字幕与剪辑](Blender/making/) |
+| 校园渲染与线框对照 | [28 张定稿](Blender/renders/) · [外景航拍](Blender/Pingdu.mp4) · 解压后打开 `Blender/index.html` 浏览离线图集 |
+| 运行与修改游戏 | [操作说明](漫游一中-操作说明.txt) · [游戏源码](Walk/) · [开发工具](gamebuild/README.md) · [构建说明](docs/BUILD.md) |
+
+主分支整包接近 1 GB。只想玩，单独下载 EXE 或 HTML 更快。需要重剪建模视频、查看 91 张试渲图或使用导航烘焙数据时，再下载[制作素材包](https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Roam-No.1-High-v1.0.0-Production.zip)，解压并合并同名目录。正常游玩和打开模型都不需要这份补充包。
 
 ## 第一版还有哪些不足？
 

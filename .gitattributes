@@ -11,3 +11,4 @@
 *.webp binary
 *.bin binary
 *.gz binary
+*.cmd text eol=crlf
