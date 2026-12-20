@@ -4,3 +4,10 @@
 *.ico binary
 /漫游一中.exe binary
 /漫游一中.html binary linguist-generated=true
+*.blend binary
+*.hdr binary
+*.mp4 binary
+*.wav binary
+*.webp binary
+*.bin binary
+*.gz binary

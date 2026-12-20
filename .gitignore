@@ -8,3 +8,10 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+/gamebuild/node_modules/
+/gamebuild/nav/bake.exe
+/Blender/refs/
+/Blender/making/tools/
+*.blend1
+*.blend2
+*.log
