@@ -1,0 +1,565 @@
+﻿[Script Info]
+Title: 秋在一中 · Blender 建模手记
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Print,Microsoft YaHei,48,&H00F5F6FC,&H00FFFFFF,&H00171D20,&H90303030,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,445)\p1\bord0\shad0\1c&H281A08&\1a&HFE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,450)\p1\bord0\shad0\1c&H281A08&\1a&HFE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,455)\p1\bord0\shad0\1c&H281A08&\1a&HFD&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,460)\p1\bord0\shad0\1c&H281A08&\1a&HFD&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,465)\p1\bord0\shad0\1c&H281A08&\1a&HFC&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,470)\p1\bord0\shad0\1c&H281A08&\1a&HFB&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,475)\p1\bord0\shad0\1c&H281A08&\1a&HFA&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,480)\p1\bord0\shad0\1c&H281A08&\1a&HF9&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,485)\p1\bord0\shad0\1c&H281A08&\1a&HF8&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,490)\p1\bord0\shad0\1c&H281A08&\1a&HF7&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,495)\p1\bord0\shad0\1c&H281A08&\1a&HF6&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,500)\p1\bord0\shad0\1c&H281A08&\1a&HF5&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,505)\p1\bord0\shad0\1c&H281A08&\1a&HF4&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,510)\p1\bord0\shad0\1c&H281A08&\1a&HF2&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,515)\p1\bord0\shad0\1c&H281A08&\1a&HF1&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,520)\p1\bord0\shad0\1c&H281A08&\1a&HEF&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,525)\p1\bord0\shad0\1c&H281A08&\1a&HEE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,530)\p1\bord0\shad0\1c&H281A08&\1a&HEC&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,535)\p1\bord0\shad0\1c&H281A08&\1a&HEB&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,540)\p1\bord0\shad0\1c&H281A08&\1a&HE9&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,545)\p1\bord0\shad0\1c&H281A08&\1a&HE7&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,550)\p1\bord0\shad0\1c&H281A08&\1a&HE5&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,555)\p1\bord0\shad0\1c&H281A08&\1a&HE3&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,560)\p1\bord0\shad0\1c&H281A08&\1a&HE2&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,565)\p1\bord0\shad0\1c&H281A08&\1a&HE0&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,570)\p1\bord0\shad0\1c&H281A08&\1a&HDE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,575)\p1\bord0\shad0\1c&H281A08&\1a&HDC&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,580)\p1\bord0\shad0\1c&H281A08&\1a&HD9&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,585)\p1\bord0\shad0\1c&H281A08&\1a&HD7&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,590)\p1\bord0\shad0\1c&H281A08&\1a&HD5&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,595)\p1\bord0\shad0\1c&H281A08&\1a&HD3&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,600)\p1\bord0\shad0\1c&H281A08&\1a&HD1&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,605)\p1\bord0\shad0\1c&H281A08&\1a&HCE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,610)\p1\bord0\shad0\1c&H281A08&\1a&HCC&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,615)\p1\bord0\shad0\1c&H281A08&\1a&HCA&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,620)\p1\bord0\shad0\1c&H281A08&\1a&HC7&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,625)\p1\bord0\shad0\1c&H281A08&\1a&HC5&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,630)\p1\bord0\shad0\1c&H281A08&\1a&HC2&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,635)\p1\bord0\shad0\1c&H281A08&\1a&HC0&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,640)\p1\bord0\shad0\1c&H281A08&\1a&HBD&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,645)\p1\bord0\shad0\1c&H281A08&\1a&HBB&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,650)\p1\bord0\shad0\1c&H281A08&\1a&HB8&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,655)\p1\bord0\shad0\1c&H281A08&\1a&HB6&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,660)\p1\bord0\shad0\1c&H281A08&\1a&HB3&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,665)\p1\bord0\shad0\1c&H281A08&\1a&HB1&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,670)\p1\bord0\shad0\1c&H281A08&\1a&HAE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,675)\p1\bord0\shad0\1c&H281A08&\1a&HAB&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,680)\p1\bord0\shad0\1c&H281A08&\1a&HA9&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,685)\p1\bord0\shad0\1c&H281A08&\1a&HA6&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,690)\p1\bord0\shad0\1c&H281A08&\1a&HA4&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,695)\p1\bord0\shad0\1c&H281A08&\1a&HA1&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,700)\p1\bord0\shad0\1c&H281A08&\1a&H9E&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,705)\p1\bord0\shad0\1c&H281A08&\1a&H9C&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,710)\p1\bord0\shad0\1c&H281A08&\1a&H99&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,715)\p1\bord0\shad0\1c&H281A08&\1a&H96&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,720)\p1\bord0\shad0\1c&H281A08&\1a&H94&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,725)\p1\bord0\shad0\1c&H281A08&\1a&H91&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,730)\p1\bord0\shad0\1c&H281A08&\1a&H8E&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,735)\p1\bord0\shad0\1c&H281A08&\1a&H8C&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,740)\p1\bord0\shad0\1c&H281A08&\1a&H89&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,745)\p1\bord0\shad0\1c&H281A08&\1a&H86&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,750)\p1\bord0\shad0\1c&H281A08&\1a&H84&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,755)\p1\bord0\shad0\1c&H281A08&\1a&H81&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,760)\p1\bord0\shad0\1c&H281A08&\1a&H7F&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,765)\p1\bord0\shad0\1c&H281A08&\1a&H7C&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,770)\p1\bord0\shad0\1c&H281A08&\1a&H79&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,775)\p1\bord0\shad0\1c&H281A08&\1a&H77&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,780)\p1\bord0\shad0\1c&H281A08&\1a&H74&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,785)\p1\bord0\shad0\1c&H281A08&\1a&H72&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,790)\p1\bord0\shad0\1c&H281A08&\1a&H6F&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,795)\p1\bord0\shad0\1c&H281A08&\1a&H6D&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,800)\p1\bord0\shad0\1c&H281A08&\1a&H6B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,805)\p1\bord0\shad0\1c&H281A08&\1a&H68&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,810)\p1\bord0\shad0\1c&H281A08&\1a&H66&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,815)\p1\bord0\shad0\1c&H281A08&\1a&H63&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,820)\p1\bord0\shad0\1c&H281A08&\1a&H61&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,825)\p1\bord0\shad0\1c&H281A08&\1a&H5F&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,830)\p1\bord0\shad0\1c&H281A08&\1a&H5D&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,835)\p1\bord0\shad0\1c&H281A08&\1a&H5B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,840)\p1\bord0\shad0\1c&H281A08&\1a&H58&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,845)\p1\bord0\shad0\1c&H281A08&\1a&H56&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,850)\p1\bord0\shad0\1c&H281A08&\1a&H54&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,855)\p1\bord0\shad0\1c&H281A08&\1a&H52&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,860)\p1\bord0\shad0\1c&H281A08&\1a&H50&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,865)\p1\bord0\shad0\1c&H281A08&\1a&H4E&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,870)\p1\bord0\shad0\1c&H281A08&\1a&H4D&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,875)\p1\bord0\shad0\1c&H281A08&\1a&H4B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,880)\p1\bord0\shad0\1c&H281A08&\1a&H49&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,885)\p1\bord0\shad0\1c&H281A08&\1a&H47&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,890)\p1\bord0\shad0\1c&H281A08&\1a&H46&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,895)\p1\bord0\shad0\1c&H281A08&\1a&H44&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,900)\p1\bord0\shad0\1c&H281A08&\1a&H42&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,905)\p1\bord0\shad0\1c&H281A08&\1a&H41&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,910)\p1\bord0\shad0\1c&H281A08&\1a&H40&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,915)\p1\bord0\shad0\1c&H281A08&\1a&H3E&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,920)\p1\bord0\shad0\1c&H281A08&\1a&H3D&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,925)\p1\bord0\shad0\1c&H281A08&\1a&H3C&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,930)\p1\bord0\shad0\1c&H281A08&\1a&H3B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,935)\p1\bord0\shad0\1c&H281A08&\1a&H3A&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,940)\p1\bord0\shad0\1c&H281A08&\1a&H39&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,945)\p1\bord0\shad0\1c&H281A08&\1a&H38&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,950)\p1\bord0\shad0\1c&H281A08&\1a&H37&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,955)\p1\bord0\shad0\1c&H281A08&\1a&H36&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,960)\p1\bord0\shad0\1c&H281A08&\1a&H35&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,965)\p1\bord0\shad0\1c&H281A08&\1a&H35&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,970)\p1\bord0\shad0\1c&H281A08&\1a&H34&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,975)\p1\bord0\shad0\1c&H281A08&\1a&H34&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,980)\p1\bord0\shad0\1c&H281A08&\1a&H34&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,985)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,990)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,995)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1000)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1005)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1010)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1015)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1020)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1025)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1030)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1035)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1040)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1045)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1050)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1055)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1060)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1065)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1070)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:00.00,0:00:06.00,Print,,0,0,0,,{\an7\pos(0,1075)\p1\bord0\shad0\1c&H281A08&\1a&H33&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 3,0:00:01.50,0:00:04.00,Print,,0,0,0,,{\an7\move(1918,0,-2,0)\p1\bord0\shad0\1c&H9FD7FF&\1a&H08&}m 0 0 l 4 0 4 560 0 560 0 0
+Dialogue: 3,0:00:01.50,0:00:04.00,Print,,0,0,0,,{\an7\move(1918,560,-2,560)\p1\bord0\shad0\1c&H9FD7FF&\1a&H19&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:01.50,0:00:04.00,Print,,0,0,0,,{\an7\move(1918,565,-2,565)\p1\bord0\shad0\1c&H9FD7FF&\1a&H33&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:01.50,0:00:04.00,Print,,0,0,0,,{\an7\move(1918,570,-2,570)\p1\bord0\shad0\1c&H9FD7FF&\1a&H4D&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:01.50,0:00:04.00,Print,,0,0,0,,{\an7\move(1918,575,-2,575)\p1\bord0\shad0\1c&H9FD7FF&\1a&H66&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:01.50,0:00:04.00,Print,,0,0,0,,{\an7\move(1918,580,-2,580)\p1\bord0\shad0\1c&H9FD7FF&\1a&H80&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:01.50,0:00:04.00,Print,,0,0,0,,{\an7\move(1918,585,-2,585)\p1\bord0\shad0\1c&H9FD7FF&\1a&H99&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:01.50,0:00:04.00,Print,,0,0,0,,{\an7\move(1918,590,-2,590)\p1\bord0\shad0\1c&H9FD7FF&\1a&HB3&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:01.50,0:00:04.00,Print,,0,0,0,,{\an7\move(1918,595,-2,595)\p1\bord0\shad0\1c&H9FD7FF&\1a&HCC&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:01.50,0:00:04.00,Print,,0,0,0,,{\an7\move(1918,600,-2,600)\p1\bord0\shad0\1c&H9FD7FF&\1a&HE6&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 7,0:00:00.24,0:00:05.88,Print,,0,0,0,,{\an7\pos(126,636)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(250,250)\fscx1\t(0,460,0.8,\fscx100)}m 0 0 l 75 0 75 6 0 6 0 0
+Dialogue: 7,0:00:00.29,0:00:05.88,Print,,0,0,0,,{\an4\move(224,650,224,636,0,460)\fnSegoe UI Semibold\fs36\b600\fsp4\1c&H6FB2FF&\1a&H00&\fad(410,264)\3c&H140800&\3a&H87&\bord1\blur2\shad0}BLENDER   +   PYTHON
+Dialogue: 7,0:00:00.47,0:00:05.90,Print,,0,0,0,,{\an4\move(110,789,110,763,0,460)\fnSource Han Serif SC Heavy\fs176\b900\fsp9\1c&HECF8FF&\1a&H00&\fad(470,266)\3c&H140800&\3a&H87&\bord2.1\blur4.2\shad0}秋在一中
+Dialogue: 7,0:00:00.84,0:00:05.90,Print,,0,0,0,,{\an4\move(125,920,125,904,0,460)\fnMicrosoft YaHei\fs50\b500\fsp3\1c&HECF8FF&\1a&H00&\fad(400,280)\3c&H140800&\3a&H87&\bord1.45\blur2.9\shad0}山东省平度第一中学   ·   三维建模手记
+Dialogue: 5,0:00:06.03,0:00:14.96,Print,,0,0,0,,{\an7\pos(88,58)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(180,180)}m 0 0 l 6 0 6 37 0 37 0 0
+Dialogue: 7,0:00:06.03,0:00:14.96,Print,,0,0,0,,{\an4\pos(112,77)\fnConsolas\fs38\b700\fsp0\1c&HECF8FF&\1a&H00&\fad(180,180)}01
+Dialogue: 7,0:00:06.03,0:00:14.96,Print,,0,0,0,,{\an4\pos(174,76)\fnMicrosoft YaHei\fs42\b700\fsp1.25\1c&HECF8FF&\1a&H00&\fad(180,180)}定比例
+Dialogue: 7,0:00:06.18,0:00:14.95,Print,,0,0,0,,{\an5\pos(524,79)\fnMicrosoft YaHei\fs34\b500\fsp1\1c&HD2CDBC&\1a&H00&\fad(160,160)}卫星底图
+Dialogue: 7,0:00:06.58,0:00:10.55,Print,,0,0,0,,{\an5\pos(1396,79)\fnMicrosoft YaHei\fs34\b500\fsp1\1c&HD2CDBC&\1a&H00&\fad(160,160)}Blender  线框俯视
+Dialogue: 7,0:00:10.72,0:00:14.95,Print,,0,0,0,,{\an5\pos(1396,79)\fnMicrosoft YaHei\fs34\b500\fsp1\1c&HD2CDBC&\1a&H00&\fad(160,160)}Blender  正射渲染
+Dialogue: 3,0:00:06.08,0:00:14.93,Print,,0,0,0,,{\an7\pos(157,133)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 30 0 30 2 0 2 0 0
+Dialogue: 3,0:00:06.08,0:00:14.93,Print,,0,0,0,,{\an7\pos(157,133)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 2 0 2 32 0 32 0 0
+Dialogue: 3,0:00:06.08,0:00:14.93,Print,,0,0,0,,{\an7\pos(157,923)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 30 0 30 2 0 2 0 0
+Dialogue: 3,0:00:06.08,0:00:14.93,Print,,0,0,0,,{\an7\pos(157,893)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 2 0 2 32 0 32 0 0
+Dialogue: 3,0:00:06.08,0:00:14.93,Print,,0,0,0,,{\an7\pos(861,133)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 30 0 30 2 0 2 0 0
+Dialogue: 3,0:00:06.08,0:00:14.93,Print,,0,0,0,,{\an7\pos(891,133)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 2 0 2 32 0 32 0 0
+Dialogue: 3,0:00:06.08,0:00:14.93,Print,,0,0,0,,{\an7\pos(861,923)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 30 0 30 2 0 2 0 0
+Dialogue: 3,0:00:06.08,0:00:14.93,Print,,0,0,0,,{\an7\pos(891,893)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 2 0 2 32 0 32 0 0
+Dialogue: 3,0:00:06.65,0:00:14.93,Print,,0,0,0,,{\an7\pos(1029,133)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 30 0 30 2 0 2 0 0
+Dialogue: 3,0:00:06.65,0:00:14.93,Print,,0,0,0,,{\an7\pos(1029,133)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 2 0 2 32 0 32 0 0
+Dialogue: 3,0:00:06.65,0:00:14.93,Print,,0,0,0,,{\an7\pos(1029,923)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 30 0 30 2 0 2 0 0
+Dialogue: 3,0:00:06.65,0:00:14.93,Print,,0,0,0,,{\an7\pos(1029,893)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 2 0 2 32 0 32 0 0
+Dialogue: 3,0:00:06.65,0:00:14.93,Print,,0,0,0,,{\an7\pos(1733,133)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 30 0 30 2 0 2 0 0
+Dialogue: 3,0:00:06.65,0:00:14.93,Print,,0,0,0,,{\an7\pos(1763,133)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 2 0 2 32 0 32 0 0
+Dialogue: 3,0:00:06.65,0:00:14.93,Print,,0,0,0,,{\an7\pos(1733,923)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 30 0 30 2 0 2 0 0
+Dialogue: 3,0:00:06.65,0:00:14.93,Print,,0,0,0,,{\an7\pos(1763,893)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 2 0 2 32 0 32 0 0
+Dialogue: 3,0:00:10.50,0:00:12.75,Print,,0,0,0,,{\an7\move(1034,140,1754,140)\p1\bord0\shad0\1c&H9FD7FF&\1a&H08&}m 0 0 l 4 0 4 776 0 776 0 0
+Dialogue: 3,0:00:06.95,0:00:10.45,Print,,0,0,0,,{\an7\pos(235,358)\p1\bord0\shad0\1c&H322311&\1a&H30&\fad(180,180)}m 0 0 l 272 0 272 84 0 84 0 0
+Dialogue: 5,0:00:07.00,0:00:10.40,Print,,0,0,0,,{\an7\pos(253,418)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(155,155)\fscx1\t(0,550,0.8,\fscx100)}m 0 0 l 236 0 236 3 0 3 0 0
+Dialogue: 5,0:00:07.00,0:00:10.40,Print,,0,0,0,,{\an7\pos(253,409)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(150,150)}m 0 0 l 3 0 3 18 0 18 0 0
+Dialogue: 5,0:00:07.16,0:00:10.40,Print,,0,0,0,,{\an7\pos(332,413)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(150,150)}m 0 0 l 3 0 3 11 0 11 0 0
+Dialogue: 5,0:00:07.32,0:00:10.40,Print,,0,0,0,,{\an7\pos(410,413)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(150,150)}m 0 0 l 3 0 3 11 0 11 0 0
+Dialogue: 5,0:00:07.48,0:00:10.40,Print,,0,0,0,,{\an7\pos(489,409)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(150,150)}m 0 0 l 3 0 3 18 0 18 0 0
+Dialogue: 7,0:00:07.30,0:00:10.40,Print,,0,0,0,,{\an5\pos(371,388)\fnConsolas\fs35\b700\fsp1\1c&HECF8FF&\1a&H00&\fad(160,160)}150 m
+Dialogue: 3,0:00:06.95,0:00:10.45,Print,,0,0,0,,{\an7\pos(1107,358)\p1\bord0\shad0\1c&H322311&\1a&H30&\fad(180,180)}m 0 0 l 272 0 272 84 0 84 0 0
+Dialogue: 5,0:00:07.00,0:00:10.40,Print,,0,0,0,,{\an7\pos(1125,418)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(155,155)\fscx1\t(0,550,0.8,\fscx100)}m 0 0 l 236 0 236 3 0 3 0 0
+Dialogue: 5,0:00:07.00,0:00:10.40,Print,,0,0,0,,{\an7\pos(1125,409)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(150,150)}m 0 0 l 3 0 3 18 0 18 0 0
+Dialogue: 5,0:00:07.16,0:00:10.40,Print,,0,0,0,,{\an7\pos(1204,413)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(150,150)}m 0 0 l 3 0 3 11 0 11 0 0
+Dialogue: 5,0:00:07.32,0:00:10.40,Print,,0,0,0,,{\an7\pos(1282,413)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(150,150)}m 0 0 l 3 0 3 11 0 11 0 0
+Dialogue: 5,0:00:07.48,0:00:10.40,Print,,0,0,0,,{\an7\pos(1361,409)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(150,150)}m 0 0 l 3 0 3 18 0 18 0 0
+Dialogue: 7,0:00:07.30,0:00:10.40,Print,,0,0,0,,{\an5\pos(1243,388)\fnConsolas\fs35\b700\fsp1\1c&HECF8FF&\1a&H00&\fad(160,160)}150 m
+Dialogue: 6,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(507,739)\p1\bord0\shad0\1c&H21180B&\1a&H2E&\fad(130,130)}m 27 0 b 42 0 54 12 54 27 54 42 42 54 27 54 12 54 0 42 0 27 0 12 12 0 27 0 m 27 6 b 15 6 6 15 6 27 6 39 15 48 27 48 39 48 48 39 48 27 48 15 39 6 27 6
+Dialogue: 6,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(509,741)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(130,130)}m 25 0 b 39 0 50 11 50 25 50 39 39 50 25 50 11 50 0 39 0 25 0 11 11 0 25 0 m 25 3 b 13 3 3 13 3 25 3 37 13 47 25 47 37 47 47 37 47 25 47 13 37 3 25 3
+Dialogue: 6,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(501,765)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(555,765)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(533,787)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 6,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(533,733)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 8,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(531,763)\p1\bord0\shad0\1c&HECF8FF&\1a&H00&\fad(110,110)}m 3 0 b 5 0 6 1 6 3 6 5 5 6 3 6 1 6 0 5 0 3 0 1 1 0 3 0
+Dialogue: 4,0:00:10.59,0:00:14.90,Print,,0,0,0,,{\an7\pos(532,246)\p1\bord0\shad0\1c&H6FB2FF&\1a&H2E&\fad(220,220)}m 0 0 l 4 0 4 486 0 486 0 0
+Dialogue: 4,0:00:10.65,0:00:14.90,Print,,0,0,0,,{\an7\pos(532,800)\p1\bord0\shad0\1c&H6FB2FF&\1a&H2E&\fad(220,220)}m 0 0 l 4 0 4 110 0 110 0 0
+Dialogue: 4,0:00:10.75,0:00:14.90,Print,,0,0,0,,{\an7\pos(570,743)\p1\bord0\shad0\1c&H322311&\1a&H14&\fad(180,180)}m 0 0 l 162 0 162 46 0 46 0 0
+Dialogue: 7,0:00:10.76,0:00:14.90,Print,,0,0,0,,{\an5\pos(651,766)\fnConsolas\fs34\b600\fsp1\1c&HECF8FF&\1a&H00&\fad(190,190)}(0, 0)
+Dialogue: 6,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(1379,739)\p1\bord0\shad0\1c&H21180B&\1a&H2E&\fad(130,130)}m 27 0 b 42 0 54 12 54 27 54 42 42 54 27 54 12 54 0 42 0 27 0 12 12 0 27 0 m 27 6 b 15 6 6 15 6 27 6 39 15 48 27 48 39 48 48 39 48 27 48 15 39 6 27 6
+Dialogue: 6,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(1381,741)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(130,130)}m 25 0 b 39 0 50 11 50 25 50 39 39 50 25 50 11 50 0 39 0 25 0 11 11 0 25 0 m 25 3 b 13 3 3 13 3 25 3 37 13 47 25 47 37 47 47 37 47 25 47 13 37 3 25 3
+Dialogue: 6,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(1373,765)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(1427,765)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(1405,787)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 6,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(1405,733)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 8,0:00:10.42,0:00:14.91,Print,,0,0,0,,{\an7\pos(1403,763)\p1\bord0\shad0\1c&HECF8FF&\1a&H00&\fad(110,110)}m 3 0 b 5 0 6 1 6 3 6 5 5 6 3 6 1 6 0 5 0 3 0 1 1 0 3 0
+Dialogue: 4,0:00:10.59,0:00:14.90,Print,,0,0,0,,{\an7\pos(1404,246)\p1\bord0\shad0\1c&H6FB2FF&\1a&H2E&\fad(220,220)}m 0 0 l 4 0 4 486 0 486 0 0
+Dialogue: 4,0:00:10.65,0:00:14.90,Print,,0,0,0,,{\an7\pos(1404,800)\p1\bord0\shad0\1c&H6FB2FF&\1a&H2E&\fad(220,220)}m 0 0 l 4 0 4 110 0 110 0 0
+Dialogue: 4,0:00:10.75,0:00:14.90,Print,,0,0,0,,{\an7\pos(1442,743)\p1\bord0\shad0\1c&H322311&\1a&H14&\fad(180,180)}m 0 0 l 162 0 162 46 0 46 0 0
+Dialogue: 7,0:00:10.76,0:00:14.90,Print,,0,0,0,,{\an5\pos(1523,766)\fnConsolas\fs34\b600\fsp1\1c&HECF8FF&\1a&H00&\fad(190,190)}(0, 0)
+Dialogue: 7,0:00:06.26,0:00:10.34,Print,,0,0,0,,{\an5\pos(960,997)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&HECF8FF&\1a&H00&\fad(126,126)\3c&H140800&\3a&H87&\bord1.15\blur2.3\shad0}按 150 米比例尺换算，原图上每米约合 2.6 个像素
+Dialogue: 7,0:00:10.44,0:00:14.92,Print,,0,0,0,,{\an5\pos(960,997)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&HECF8FF&\1a&H00&\fad(126,126)\3c&H140800&\3a&H87&\bord1.15\blur2.3\shad0}以广场水池为原点，沿南北方向画出校园中轴
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,832)\p1\bord0\shad0\1c&HEAF2F6&\1a&HFE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,837)\p1\bord0\shad0\1c&HEAF2F6&\1a&HFD&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,842)\p1\bord0\shad0\1c&HEAF2F6&\1a&HFB&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,847)\p1\bord0\shad0\1c&HEAF2F6&\1a&HF8&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,852)\p1\bord0\shad0\1c&HEAF2F6&\1a&HF5&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,857)\p1\bord0\shad0\1c&HEAF2F6&\1a&HF2&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,862)\p1\bord0\shad0\1c&HEAF2F6&\1a&HED&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,867)\p1\bord0\shad0\1c&HEAF2F6&\1a&HE9&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,872)\p1\bord0\shad0\1c&HEAF2F6&\1a&HE4&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,877)\p1\bord0\shad0\1c&HEAF2F6&\1a&HDE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,882)\p1\bord0\shad0\1c&HEAF2F6&\1a&HD8&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,887)\p1\bord0\shad0\1c&HEAF2F6&\1a&HD2&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,892)\p1\bord0\shad0\1c&HEAF2F6&\1a&HCC&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,897)\p1\bord0\shad0\1c&HEAF2F6&\1a&HC5&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,902)\p1\bord0\shad0\1c&HEAF2F6&\1a&HBE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,907)\p1\bord0\shad0\1c&HEAF2F6&\1a&HB7&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,912)\p1\bord0\shad0\1c&HEAF2F6&\1a&HAF&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,917)\p1\bord0\shad0\1c&HEAF2F6&\1a&HA8&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,922)\p1\bord0\shad0\1c&HEAF2F6&\1a&HA0&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,927)\p1\bord0\shad0\1c&HEAF2F6&\1a&H98&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,932)\p1\bord0\shad0\1c&HEAF2F6&\1a&H91&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,937)\p1\bord0\shad0\1c&HEAF2F6&\1a&H89&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,942)\p1\bord0\shad0\1c&HEAF2F6&\1a&H81&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,947)\p1\bord0\shad0\1c&HEAF2F6&\1a&H79&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,952)\p1\bord0\shad0\1c&HEAF2F6&\1a&H71&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,957)\p1\bord0\shad0\1c&HEAF2F6&\1a&H6A&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,962)\p1\bord0\shad0\1c&HEAF2F6&\1a&H62&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,967)\p1\bord0\shad0\1c&HEAF2F6&\1a&H5B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,972)\p1\bord0\shad0\1c&HEAF2F6&\1a&H54&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,977)\p1\bord0\shad0\1c&HEAF2F6&\1a&H4D&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,982)\p1\bord0\shad0\1c&HEAF2F6&\1a&H46&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,987)\p1\bord0\shad0\1c&HEAF2F6&\1a&H3F&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,992)\p1\bord0\shad0\1c&HEAF2F6&\1a&H39&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,997)\p1\bord0\shad0\1c&HEAF2F6&\1a&H34&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1002)\p1\bord0\shad0\1c&HEAF2F6&\1a&H2E&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1007)\p1\bord0\shad0\1c&HEAF2F6&\1a&H29&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1012)\p1\bord0\shad0\1c&HEAF2F6&\1a&H25&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1017)\p1\bord0\shad0\1c&HEAF2F6&\1a&H21&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1022)\p1\bord0\shad0\1c&HEAF2F6&\1a&H1D&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1027)\p1\bord0\shad0\1c&HEAF2F6&\1a&H1A&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1032)\p1\bord0\shad0\1c&HEAF2F6&\1a&H18&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1037)\p1\bord0\shad0\1c&HEAF2F6&\1a&H16&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1042)\p1\bord0\shad0\1c&HEAF2F6&\1a&H15&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1047)\p1\bord0\shad0\1c&HEAF2F6&\1a&H14&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1052)\p1\bord0\shad0\1c&HEAF2F6&\1a&H14&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1057)\p1\bord0\shad0\1c&HEAF2F6&\1a&H14&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1062)\p1\bord0\shad0\1c&HEAF2F6&\1a&H14&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1067)\p1\bord0\shad0\1c&HEAF2F6&\1a&H14&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1072)\p1\bord0\shad0\1c&HEAF2F6&\1a&H14&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,1077)\p1\bord0\shad0\1c&HEAF2F6&\1a&H14&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HEAF2F6&\1a&H57&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,5)\p1\bord0\shad0\1c&HEAF2F6&\1a&H57&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,10)\p1\bord0\shad0\1c&HEAF2F6&\1a&H57&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,15)\p1\bord0\shad0\1c&HEAF2F6&\1a&H57&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,20)\p1\bord0\shad0\1c&HEAF2F6&\1a&H57&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,25)\p1\bord0\shad0\1c&HEAF2F6&\1a&H57&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,30)\p1\bord0\shad0\1c&HEAF2F6&\1a&H58&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,35)\p1\bord0\shad0\1c&HEAF2F6&\1a&H5A&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,40)\p1\bord0\shad0\1c&HEAF2F6&\1a&H5D&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,45)\p1\bord0\shad0\1c&HEAF2F6&\1a&H61&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,50)\p1\bord0\shad0\1c&HEAF2F6&\1a&H65&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,55)\p1\bord0\shad0\1c&HEAF2F6&\1a&H6A&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,60)\p1\bord0\shad0\1c&HEAF2F6&\1a&H6F&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,65)\p1\bord0\shad0\1c&HEAF2F6&\1a&H75&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,70)\p1\bord0\shad0\1c&HEAF2F6&\1a&H7B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,75)\p1\bord0\shad0\1c&HEAF2F6&\1a&H82&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,80)\p1\bord0\shad0\1c&HEAF2F6&\1a&H89&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,85)\p1\bord0\shad0\1c&HEAF2F6&\1a&H90&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,90)\p1\bord0\shad0\1c&HEAF2F6&\1a&H98&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,95)\p1\bord0\shad0\1c&HEAF2F6&\1a&H9F&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,100)\p1\bord0\shad0\1c&HEAF2F6&\1a&HA7&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,105)\p1\bord0\shad0\1c&HEAF2F6&\1a&HAF&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,110)\p1\bord0\shad0\1c&HEAF2F6&\1a&HB6&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,115)\p1\bord0\shad0\1c&HEAF2F6&\1a&HBE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,120)\p1\bord0\shad0\1c&HEAF2F6&\1a&HC5&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,125)\p1\bord0\shad0\1c&HEAF2F6&\1a&HCD&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,130)\p1\bord0\shad0\1c&HEAF2F6&\1a&HD4&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,135)\p1\bord0\shad0\1c&HEAF2F6&\1a&HDA&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,140)\p1\bord0\shad0\1c&HEAF2F6&\1a&HE1&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,145)\p1\bord0\shad0\1c&HEAF2F6&\1a&HE6&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,150)\p1\bord0\shad0\1c&HEAF2F6&\1a&HEC&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,155)\p1\bord0\shad0\1c&HEAF2F6&\1a&HF1&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,160)\p1\bord0\shad0\1c&HEAF2F6&\1a&HF5&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,165)\p1\bord0\shad0\1c&HEAF2F6&\1a&HF8&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,170)\p1\bord0\shad0\1c&HEAF2F6&\1a&HFB&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:15.00,0:00:48.00,Print,,0,0,0,,{\an7\pos(0,175)\p1\bord0\shad0\1c&HEAF2F6&\1a&HFD&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 5,0:00:15.05,0:00:26.92,Print,,0,0,0,,{\an7\pos(86,67)\p1\bord0\shad0\1c&H3B69E9&\1a&H00&\fad(180,180)}m 0 0 l 6 0 6 37 0 37 0 0
+Dialogue: 7,0:00:15.05,0:00:26.92,Print,,0,0,0,,{\an4\pos(110,86)\fnConsolas\fs38\b700\fsp0\1c&H322311&\1a&H00&\fad(180,180)}02
+Dialogue: 7,0:00:15.05,0:00:26.92,Print,,0,0,0,,{\an4\pos(172,85)\fnMicrosoft YaHei\fs42\b700\fsp1.25\1c&H322311&\1a&H00&\fad(180,180)}校园布局
+Dialogue: 5,0:00:15.05,0:00:26.92,Print,,0,0,0,,{\an7\pos(350,71)\p1\bord0\shad0\1c&H5C5145&\1a&H33&\fad(180,180)}m 0 0 l 2 0 2 29 0 29 0 0
+Dialogue: 7,0:00:15.05,0:00:26.92,Print,,0,0,0,,{\an4\pos(371,86)\fnMicrosoft YaHei\fs34\b400\fsp1\1c&H5C5145&\1a&H00&\fad(180,180)}分层重演
+Dialogue: 7,0:00:15.11,0:00:18.57,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&H322311&\1a&H00&\fad(126,126)}从南门往里，先摆好五星花坛和椭圆水池
+Dialogue: 7,0:00:18.65,0:00:22.00,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&H322311&\1a&H00&\fad(126,126)}西侧铺开跑道和球场，东侧留出湖岸
+Dialogue: 7,0:00:22.14,0:00:26.90,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&H322311&\1a&H00&\fad(126,126)}按屋顶轮廓定位楼群，再对照航拍估算高度
+Dialogue: 5,0:00:27.05,0:00:38.91,Print,,0,0,0,,{\an7\pos(86,67)\p1\bord0\shad0\1c&H3B69E9&\1a&H00&\fad(180,180)}m 0 0 l 6 0 6 37 0 37 0 0
+Dialogue: 7,0:00:27.05,0:00:38.91,Print,,0,0,0,,{\an4\pos(110,86)\fnConsolas\fs38\b700\fsp0\1c&H322311&\1a&H00&\fad(180,180)}03
+Dialogue: 7,0:00:27.05,0:00:38.91,Print,,0,0,0,,{\an4\pos(172,85)\fnMicrosoft YaHei\fs42\b700\fsp1.25\1c&H322311&\1a&H00&\fad(180,180)}教学楼
+Dialogue: 5,0:00:27.05,0:00:38.91,Print,,0,0,0,,{\an7\pos(312,71)\p1\bord0\shad0\1c&H5C5145&\1a&H33&\fad(180,180)}m 0 0 l 2 0 2 29 0 29 0 0
+Dialogue: 7,0:00:27.05,0:00:38.91,Print,,0,0,0,,{\an4\pos(333,86)\fnMicrosoft YaHei\fs34\b400\fsp1\1c&H5C5145&\1a&H00&\fad(180,180)}分层重演
+Dialogue: 7,0:00:27.06,0:00:29.52,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&H322311&\1a&H00&\fad(126,126)}按 U 形平面，搭出四层白模
+Dialogue: 7,0:00:29.62,0:00:32.84,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&H322311&\1a&H00&\fad(126,126)}南立面每层六个开间，每间排三扇窗
+Dialogue: 7,0:00:32.95,0:00:35.92,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&H322311&\1a&H00&\fad(126,126)}三栋楼依次错开，用连廊接起来
+Dialogue: 7,0:00:36.03,0:00:38.94,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&H322311&\1a&H00&\fad(126,126)}分别设置砖墙、瓦顶和玻璃的材质
+Dialogue: 5,0:00:39.05,0:00:47.94,Print,,0,0,0,,{\an7\pos(86,67)\p1\bord0\shad0\1c&H3B69E9&\1a&H00&\fad(180,180)}m 0 0 l 6 0 6 37 0 37 0 0
+Dialogue: 7,0:00:39.05,0:00:47.94,Print,,0,0,0,,{\an4\pos(110,86)\fnConsolas\fs38\b700\fsp0\1c&H322311&\1a&H00&\fad(180,180)}04
+Dialogue: 7,0:00:39.05,0:00:47.94,Print,,0,0,0,,{\an4\pos(172,85)\fnMicrosoft YaHei\fs42\b700\fsp1.25\1c&H322311&\1a&H00&\fad(180,180)}校名石
+Dialogue: 5,0:00:39.05,0:00:47.94,Print,,0,0,0,,{\an7\pos(312,71)\p1\bord0\shad0\1c&H5C5145&\1a&H33&\fad(180,180)}m 0 0 l 2 0 2 29 0 29 0 0
+Dialogue: 7,0:00:39.05,0:00:47.94,Print,,0,0,0,,{\an4\pos(333,86)\fnMicrosoft YaHei\fs34\b400\fsp1\1c&H5C5145&\1a&H00&\fad(180,180)}分层重演
+Dialogue: 7,0:00:39.07,0:00:41.61,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&H322311&\1a&H00&\fad(126,126)}从照片中提取校名的笔画轮廓
+Dialogue: 7,0:00:41.70,0:00:44.81,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&H322311&\1a&H00&\fad(126,126)}填上朱红，再把曲线挤出厚度
+Dialogue: 7,0:00:44.91,0:00:47.96,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&H322311&\1a&H00&\fad(126,126)}让题字贴合花岗岩表面
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,778)\p1\bord0\shad0\1c&H281A08&\1a&HFE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,783)\p1\bord0\shad0\1c&H281A08&\1a&HFD&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,788)\p1\bord0\shad0\1c&H281A08&\1a&HFB&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,793)\p1\bord0\shad0\1c&H281A08&\1a&HF9&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,798)\p1\bord0\shad0\1c&H281A08&\1a&HF7&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,803)\p1\bord0\shad0\1c&H281A08&\1a&HF5&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,808)\p1\bord0\shad0\1c&H281A08&\1a&HF2&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,813)\p1\bord0\shad0\1c&H281A08&\1a&HEF&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,818)\p1\bord0\shad0\1c&H281A08&\1a&HEC&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,823)\p1\bord0\shad0\1c&H281A08&\1a&HE8&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,828)\p1\bord0\shad0\1c&H281A08&\1a&HE5&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,833)\p1\bord0\shad0\1c&H281A08&\1a&HE1&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,838)\p1\bord0\shad0\1c&H281A08&\1a&HDD&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,843)\p1\bord0\shad0\1c&H281A08&\1a&HD8&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,848)\p1\bord0\shad0\1c&H281A08&\1a&HD4&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,853)\p1\bord0\shad0\1c&H281A08&\1a&HCF&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,858)\p1\bord0\shad0\1c&H281A08&\1a&HCA&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,863)\p1\bord0\shad0\1c&H281A08&\1a&HC5&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,868)\p1\bord0\shad0\1c&H281A08&\1a&HC0&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,873)\p1\bord0\shad0\1c&H281A08&\1a&HBB&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,878)\p1\bord0\shad0\1c&H281A08&\1a&HB6&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,883)\p1\bord0\shad0\1c&H281A08&\1a&HB1&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,888)\p1\bord0\shad0\1c&H281A08&\1a&HAB&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,893)\p1\bord0\shad0\1c&H281A08&\1a&HA6&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,898)\p1\bord0\shad0\1c&H281A08&\1a&HA0&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,903)\p1\bord0\shad0\1c&H281A08&\1a&H9B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,908)\p1\bord0\shad0\1c&H281A08&\1a&H96&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,913)\p1\bord0\shad0\1c&H281A08&\1a&H90&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,918)\p1\bord0\shad0\1c&H281A08&\1a&H8B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,923)\p1\bord0\shad0\1c&H281A08&\1a&H85&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,928)\p1\bord0\shad0\1c&H281A08&\1a&H80&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,933)\p1\bord0\shad0\1c&H281A08&\1a&H7B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,938)\p1\bord0\shad0\1c&H281A08&\1a&H75&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,943)\p1\bord0\shad0\1c&H281A08&\1a&H70&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,948)\p1\bord0\shad0\1c&H281A08&\1a&H6B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,953)\p1\bord0\shad0\1c&H281A08&\1a&H67&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,958)\p1\bord0\shad0\1c&H281A08&\1a&H62&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,963)\p1\bord0\shad0\1c&H281A08&\1a&H5D&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,968)\p1\bord0\shad0\1c&H281A08&\1a&H59&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,973)\p1\bord0\shad0\1c&H281A08&\1a&H55&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,978)\p1\bord0\shad0\1c&H281A08&\1a&H51&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,983)\p1\bord0\shad0\1c&H281A08&\1a&H4D&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,988)\p1\bord0\shad0\1c&H281A08&\1a&H49&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,993)\p1\bord0\shad0\1c&H281A08&\1a&H46&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,998)\p1\bord0\shad0\1c&H281A08&\1a&H43&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1003)\p1\bord0\shad0\1c&H281A08&\1a&H40&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1008)\p1\bord0\shad0\1c&H281A08&\1a&H3E&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1013)\p1\bord0\shad0\1c&H281A08&\1a&H3C&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1018)\p1\bord0\shad0\1c&H281A08&\1a&H3A&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1023)\p1\bord0\shad0\1c&H281A08&\1a&H38&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1028)\p1\bord0\shad0\1c&H281A08&\1a&H37&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1033)\p1\bord0\shad0\1c&H281A08&\1a&H36&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1038)\p1\bord0\shad0\1c&H281A08&\1a&H36&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1043)\p1\bord0\shad0\1c&H281A08&\1a&H36&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1048)\p1\bord0\shad0\1c&H281A08&\1a&H36&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1053)\p1\bord0\shad0\1c&H281A08&\1a&H36&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1058)\p1\bord0\shad0\1c&H281A08&\1a&H36&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1063)\p1\bord0\shad0\1c&H281A08&\1a&H36&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1068)\p1\bord0\shad0\1c&H281A08&\1a&H36&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1073)\p1\bord0\shad0\1c&H281A08&\1a&H36&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,1078)\p1\bord0\shad0\1c&H281A08&\1a&H36&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H281A08&\1a&H3B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,5)\p1\bord0\shad0\1c&H281A08&\1a&H3B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,10)\p1\bord0\shad0\1c&H281A08&\1a&H3B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,15)\p1\bord0\shad0\1c&H281A08&\1a&H3B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,20)\p1\bord0\shad0\1c&H281A08&\1a&H3B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,25)\p1\bord0\shad0\1c&H281A08&\1a&H3B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,30)\p1\bord0\shad0\1c&H281A08&\1a&H3B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,35)\p1\bord0\shad0\1c&H281A08&\1a&H3B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,40)\p1\bord0\shad0\1c&H281A08&\1a&H3D&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,45)\p1\bord0\shad0\1c&H281A08&\1a&H3F&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,50)\p1\bord0\shad0\1c&H281A08&\1a&H41&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,55)\p1\bord0\shad0\1c&H281A08&\1a&H44&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,60)\p1\bord0\shad0\1c&H281A08&\1a&H47&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,65)\p1\bord0\shad0\1c&H281A08&\1a&H4B&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,70)\p1\bord0\shad0\1c&H281A08&\1a&H4F&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,75)\p1\bord0\shad0\1c&H281A08&\1a&H54&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,80)\p1\bord0\shad0\1c&H281A08&\1a&H59&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,85)\p1\bord0\shad0\1c&H281A08&\1a&H5E&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,90)\p1\bord0\shad0\1c&H281A08&\1a&H64&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,95)\p1\bord0\shad0\1c&H281A08&\1a&H6A&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,100)\p1\bord0\shad0\1c&H281A08&\1a&H70&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,105)\p1\bord0\shad0\1c&H281A08&\1a&H76&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,110)\p1\bord0\shad0\1c&H281A08&\1a&H7D&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,115)\p1\bord0\shad0\1c&H281A08&\1a&H84&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,120)\p1\bord0\shad0\1c&H281A08&\1a&H8A&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,125)\p1\bord0\shad0\1c&H281A08&\1a&H91&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,130)\p1\bord0\shad0\1c&H281A08&\1a&H98&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,135)\p1\bord0\shad0\1c&H281A08&\1a&H9F&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,140)\p1\bord0\shad0\1c&H281A08&\1a&HA6&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,145)\p1\bord0\shad0\1c&H281A08&\1a&HAD&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,150)\p1\bord0\shad0\1c&H281A08&\1a&HB4&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,155)\p1\bord0\shad0\1c&H281A08&\1a&HBA&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,160)\p1\bord0\shad0\1c&H281A08&\1a&HC1&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,165)\p1\bord0\shad0\1c&H281A08&\1a&HC7&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,170)\p1\bord0\shad0\1c&H281A08&\1a&HCE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,175)\p1\bord0\shad0\1c&H281A08&\1a&HD4&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,180)\p1\bord0\shad0\1c&H281A08&\1a&HD9&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,185)\p1\bord0\shad0\1c&H281A08&\1a&HDF&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,190)\p1\bord0\shad0\1c&H281A08&\1a&HE4&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,195)\p1\bord0\shad0\1c&H281A08&\1a&HE9&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,200)\p1\bord0\shad0\1c&H281A08&\1a&HED&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,205)\p1\bord0\shad0\1c&H281A08&\1a&HF1&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,210)\p1\bord0\shad0\1c&H281A08&\1a&HF5&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,215)\p1\bord0\shad0\1c&H281A08&\1a&HF8&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,220)\p1\bord0\shad0\1c&H281A08&\1a&HFA&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,225)\p1\bord0\shad0\1c&H281A08&\1a&HFC&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 0,0:00:48.00,0:01:06.00,Print,,0,0,0,,{\an7\pos(0,230)\p1\bord0\shad0\1c&H281A08&\1a&HFE&}m 0 0 l 1920 0 1920 5 0 5 0 0
+Dialogue: 5,0:00:48.04,0:00:56.93,Print,,0,0,0,,{\an7\pos(86,67)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(180,180)}m 0 0 l 6 0 6 37 0 37 0 0
+Dialogue: 7,0:00:48.04,0:00:56.93,Print,,0,0,0,,{\an4\pos(110,86)\fnConsolas\fs38\b700\fsp0\1c&HECF8FF&\1a&H00&\fad(180,180)}05
+Dialogue: 7,0:00:48.04,0:00:56.93,Print,,0,0,0,,{\an4\pos(172,85)\fnMicrosoft YaHei\fs42\b700\fsp1.25\1c&HECF8FF&\1a&H00&\fad(180,180)}光与树影
+Dialogue: 5,0:00:48.04,0:00:56.93,Print,,0,0,0,,{\an7\pos(350,71)\p1\bord0\shad0\1c&HD2CDBC&\1a&H33&\fad(180,180)}m 0 0 l 2 0 2 29 0 29 0 0
+Dialogue: 7,0:00:48.04,0:00:56.93,Print,,0,0,0,,{\an4\pos(371,86)\fnMicrosoft YaHei\fs34\b400\fsp1\1c&HD2CDBC&\1a&H00&\fad(180,180)}试渲记录
+Dialogue: 7,0:00:48.04,0:00:49.47,Print,,0,0,0,,{\an6\pos(1832,86)\fnMicrosoft YaHei\fs36\b500\fsp1.4\1c&HECF8FF&\1a&H00&\fad(140,140)\3c&H140800&\3a&H87&\bord1\blur2\shad0}01   /   楼群
+Dialogue: 7,0:00:49.50,0:00:50.98,Print,,0,0,0,,{\an6\pos(1832,86)\fnMicrosoft YaHei\fs36\b500\fsp1.4\1c&HECF8FF&\1a&H00&\fad(140,140)\3c&H140800&\3a&H87&\bord1\blur2\shad0}02   /   中轴广场
+Dialogue: 7,0:00:51.01,0:00:52.48,Print,,0,0,0,,{\an6\pos(1832,86)\fnMicrosoft YaHei\fs36\b500\fsp1.4\1c&HECF8FF&\1a&H00&\fad(140,140)\3c&H140800&\3a&H87&\bord1\blur2\shad0}03   /   植被与街区
+Dialogue: 7,0:00:48.15,0:00:52.39,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&HECF8FF&\1a&H00&\fad(126,126)\3c&H140800&\3a&H87&\bord1.15\blur2.3\shad0}三张早期试渲，记录了楼群、广场和树林的变化
+Dialogue: 7,0:00:52.54,0:00:54.00,Print,,0,0,0,,{\an6\pos(1832,86)\fnMicrosoft YaHei\fs36\b500\fsp1.4\1c&HECF8FF&\1a&H00&\fad(140,140)\3c&H140800&\3a&H87&\bord1\blur2\shad0}水杉路   /   早期布光
+Dialogue: 7,0:00:54.04,0:00:56.94,Print,,0,0,0,,{\an6\pos(1832,86)\fnMicrosoft YaHei\fs36\b500\fsp1.4\1c&HECF8FF&\1a&H00&\fad(140,140)\3c&H140800&\3a&H87&\bord1\blur2\shad0}水杉路   /   太阳高度角  53°
+Dialogue: 7,0:00:52.56,0:00:56.93,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&HECF8FF&\1a&H00&\fad(126,126)\3c&H140800&\3a&H87&\bord1.15\blur2.3\shad0}树荫太暗，调高太阳角度，让光落到路面上
+Dialogue: 5,0:00:57.05,0:01:05.92,Print,,0,0,0,,{\an7\pos(86,67)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(180,180)}m 0 0 l 6 0 6 37 0 37 0 0
+Dialogue: 7,0:00:57.05,0:01:05.92,Print,,0,0,0,,{\an4\pos(110,86)\fnConsolas\fs38\b700\fsp0\1c&HECF8FF&\1a&H00&\fad(180,180)}06
+Dialogue: 7,0:00:57.05,0:01:05.92,Print,,0,0,0,,{\an4\pos(172,85)\fnMicrosoft YaHei\fs42\b700\fsp1.25\1c&HECF8FF&\1a&H00&\fad(180,180)}东湖倒影
+Dialogue: 5,0:00:57.05,0:01:05.92,Print,,0,0,0,,{\an7\pos(350,71)\p1\bord0\shad0\1c&HD2CDBC&\1a&H33&\fad(180,180)}m 0 0 l 2 0 2 29 0 29 0 0
+Dialogue: 7,0:00:57.05,0:01:05.92,Print,,0,0,0,,{\an4\pos(371,86)\fnMicrosoft YaHei\fs34\b400\fsp1\1c&HD2CDBC&\1a&H00&\fad(180,180)}试渲记录
+Dialogue: 7,0:00:57.10,0:00:59.48,Print,,0,0,0,,{\an6\pos(1832,86)\fnMicrosoft YaHei\fs36\b500\fsp1.4\1c&HECF8FF&\1a&H00&\fad(140,140)\3c&H140800&\3a&H87&\bord1\blur2\shad0}早期   /   粗糙度  0.157
+Dialogue: 7,0:01:02.44,0:01:05.88,Print,,0,0,0,,{\an6\pos(1832,86)\fnMicrosoft YaHei\fs36\b500\fsp1.4\1c&HECF8FF&\1a&H00&\fad(140,140)\3c&H140800&\3a&H87&\bord1\blur2\shad0}定稿   /   粗糙度  0.073
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,180,1918,180)\p1\bord0\shad0\1c&H9FD7FF&\1a&H08&}m 0 0 l 4 0 4 710 0 710 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,175,1918,175)\p1\bord0\shad0\1c&H9FD7FF&\1a&H19&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,890,1918,890)\p1\bord0\shad0\1c&H9FD7FF&\1a&H19&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,170,1918,170)\p1\bord0\shad0\1c&H9FD7FF&\1a&H33&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,895,1918,895)\p1\bord0\shad0\1c&H9FD7FF&\1a&H33&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,165,1918,165)\p1\bord0\shad0\1c&H9FD7FF&\1a&H4D&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,900,1918,900)\p1\bord0\shad0\1c&H9FD7FF&\1a&H4D&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,160,1918,160)\p1\bord0\shad0\1c&H9FD7FF&\1a&H66&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,905,1918,905)\p1\bord0\shad0\1c&H9FD7FF&\1a&H66&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,155,1918,155)\p1\bord0\shad0\1c&H9FD7FF&\1a&H80&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,910,1918,910)\p1\bord0\shad0\1c&H9FD7FF&\1a&H80&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,150,1918,150)\p1\bord0\shad0\1c&H9FD7FF&\1a&H99&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,915,1918,915)\p1\bord0\shad0\1c&H9FD7FF&\1a&H99&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,145,1918,145)\p1\bord0\shad0\1c&H9FD7FF&\1a&HB3&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,920,1918,920)\p1\bord0\shad0\1c&H9FD7FF&\1a&HB3&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,140,1918,140)\p1\bord0\shad0\1c&H9FD7FF&\1a&HCC&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,925,1918,925)\p1\bord0\shad0\1c&H9FD7FF&\1a&HCC&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,135,1918,135)\p1\bord0\shad0\1c&H9FD7FF&\1a&HE6&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 3,0:00:59.50,0:01:02.50,Print,,0,0,0,,{\an7\move(-2,930,1918,930)\p1\bord0\shad0\1c&H9FD7FF&\1a&HE6&}m 0 0 l 4 0 4 5 0 5 0 0
+Dialogue: 7,0:00:57.13,0:01:00.39,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&HECF8FF&\1a&H00&\fad(126,126)\3c&H140800&\3a&H87&\bord1.15\blur2.3\shad0}原先的湖水偏蓝，岸边的树影也糊成一片
+Dialogue: 7,0:01:00.50,0:01:03.15,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&HECF8FF&\1a&H00&\fad(126,126)\3c&H140800&\3a&H87&\bord1.15\blur2.3\shad0}降低水面粗糙度，减弱波纹起伏
+Dialogue: 7,0:01:03.24,0:01:05.95,Print,,0,0,0,,{\an5\pos(960,982)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&HECF8FF&\1a&H00&\fad(126,126)\3c&H140800&\3a&H87&\bord1.15\blur2.3\shad0}水杉和桥洞的倒影就清楚了
+Dialogue: 5,0:01:06.05,0:01:14.93,Print,,0,0,0,,{\an7\pos(88,52)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(180,180)}m 0 0 l 6 0 6 37 0 37 0 0
+Dialogue: 7,0:01:06.05,0:01:14.93,Print,,0,0,0,,{\an4\pos(112,71)\fnConsolas\fs38\b700\fsp0\1c&HECF8FF&\1a&H00&\fad(180,180)}07
+Dialogue: 7,0:01:06.05,0:01:14.93,Print,,0,0,0,,{\an4\pos(174,70)\fnMicrosoft YaHei\fs42\b700\fsp1.25\1c&HECF8FF&\1a&H00&\fad(180,180)}机位校准
+Dialogue: 3,0:01:06.02,0:01:14.95,Print,,0,0,0,,{\an7\pos(233,125)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 30 0 30 2 0 2 0 0
+Dialogue: 3,0:01:06.02,0:01:14.95,Print,,0,0,0,,{\an7\pos(233,125)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 2 0 2 32 0 32 0 0
+Dialogue: 3,0:01:06.02,0:01:14.95,Print,,0,0,0,,{\an7\pos(233,949)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 30 0 30 2 0 2 0 0
+Dialogue: 3,0:01:06.02,0:01:14.95,Print,,0,0,0,,{\an7\pos(233,919)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 2 0 2 32 0 32 0 0
+Dialogue: 3,0:01:06.02,0:01:14.95,Print,,0,0,0,,{\an7\pos(1657,125)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 30 0 30 2 0 2 0 0
+Dialogue: 3,0:01:06.02,0:01:14.95,Print,,0,0,0,,{\an7\pos(1687,125)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 2 0 2 32 0 32 0 0
+Dialogue: 3,0:01:06.02,0:01:14.95,Print,,0,0,0,,{\an7\pos(1657,949)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 30 0 30 2 0 2 0 0
+Dialogue: 3,0:01:06.02,0:01:14.95,Print,,0,0,0,,{\an7\pos(1687,919)\p1\bord0\shad0\1c&HD2CDBC&\1a&H38&\fad(140,140)}m 0 0 l 2 0 2 32 0 32 0 0
+Dialogue: 7,0:01:06.08,0:01:08.71,Print,,0,0,0,,{\an5\pos(960,72)\fnMicrosoft YaHei\fs34\b500\fsp1\1c&HD2CDBC&\1a&H00&\fad(160,160)}南门航拍参考
+Dialogue: 7,0:01:08.82,0:01:11.19,Print,,0,0,0,,{\an5\pos(960,72)\fnMicrosoft YaHei\fs34\b500\fsp1\1c&HD2CDBC&\1a&H00&\fad(160,160)}相机调整重演
+Dialogue: 7,0:01:11.32,0:01:14.96,Print,,0,0,0,,{\an5\pos(960,72)\fnMicrosoft YaHei\fs34\b500\fsp1\1c&HD2CDBC&\1a&H00&\fad(160,160)}同机位渲染
+Dialogue: 7,0:01:06.13,0:01:08.79,Print,,0,0,0,,{\an6\pos(1830,72)\fnMicrosoft YaHei\fs34\b400\fsp1\1c&HD2CDBC&\1a&H00&\fad(170,170)}参考画幅   1206 × 679 px
+Dialogue: 7,0:01:08.80,0:01:10.56,Print,,0,0,0,,{\an6\pos(1830,72)\fnMicrosoft YaHei\fs34\b500\fsp1\1c&H6FB2FF&\1a&H00&\fad(170,170)}调整前中位数   23.7 px
+Dialogue: 7,0:01:10.80,0:01:14.93,Print,,0,0,0,,{\an6\pos(1830,72)\fnMicrosoft YaHei\fs34\b500\fsp1\1c&H6FB2FF&\1a&H00&\fad(170,170)}调整后中位数   4.1 px
+Dialogue: 6,0:01:06.37,0:01:13.97,Print,,0,0,0,,{\an7\pos(925,770)\p1\bord0\shad0\1c&H21180B&\1a&H2E&\fad(130,130)}m 24 0 b 37 0 48 11 48 24 48 37 37 48 24 48 11 48 0 37 0 24 0 11 11 0 24 0 m 24 6 b 14 6 6 14 6 24 6 34 14 42 24 42 34 42 42 34 42 24 42 14 34 6 24 6
+Dialogue: 6,0:01:06.37,0:01:13.97,Print,,0,0,0,,{\an7\pos(927,772)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(130,130)}m 22 0 b 34 0 44 10 44 22 44 34 34 44 22 44 10 44 0 34 0 22 0 10 10 0 22 0 m 22 3 b 12 3 3 12 3 22 3 32 12 41 22 41 32 41 41 32 41 22 41 12 32 3 22 3
+Dialogue: 6,0:01:06.37,0:01:13.97,Print,,0,0,0,,{\an7\pos(919,793)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:06.37,0:01:13.97,Print,,0,0,0,,{\an7\pos(967,793)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:06.37,0:01:13.97,Print,,0,0,0,,{\an7\pos(948,812)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 6,0:01:06.37,0:01:13.97,Print,,0,0,0,,{\an7\pos(948,764)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 8,0:01:06.37,0:01:13.97,Print,,0,0,0,,{\an7\pos(946,791)\p1\bord0\shad0\1c&HECF8FF&\1a&H00&\fad(110,110)}m 3 0 b 5 0 6 1 6 3 6 5 5 6 3 6 1 6 0 5 0 3 0 1 1 0 3 0
+Dialogue: 6,0:01:06.63,0:01:13.97,Print,,0,0,0,,{\an7\pos(759,758)\p1\bord0\shad0\1c&H21180B&\1a&H2E&\fad(130,130)}m 24 0 b 37 0 48 11 48 24 48 37 37 48 24 48 11 48 0 37 0 24 0 11 11 0 24 0 m 24 6 b 14 6 6 14 6 24 6 34 14 42 24 42 34 42 42 34 42 24 42 14 34 6 24 6
+Dialogue: 6,0:01:06.63,0:01:13.97,Print,,0,0,0,,{\an7\pos(761,760)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(130,130)}m 22 0 b 34 0 44 10 44 22 44 34 34 44 22 44 10 44 0 34 0 22 0 10 10 0 22 0 m 22 3 b 12 3 3 12 3 22 3 32 12 41 22 41 32 41 41 32 41 22 41 12 32 3 22 3
+Dialogue: 6,0:01:06.63,0:01:13.97,Print,,0,0,0,,{\an7\pos(753,781)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:06.63,0:01:13.97,Print,,0,0,0,,{\an7\pos(801,781)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:06.63,0:01:13.97,Print,,0,0,0,,{\an7\pos(782,800)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 6,0:01:06.63,0:01:13.97,Print,,0,0,0,,{\an7\pos(782,752)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 8,0:01:06.63,0:01:13.97,Print,,0,0,0,,{\an7\pos(780,779)\p1\bord0\shad0\1c&HECF8FF&\1a&H00&\fad(110,110)}m 3 0 b 5 0 6 1 6 3 6 5 5 6 3 6 1 6 0 5 0 3 0 1 1 0 3 0
+Dialogue: 6,0:01:06.89,0:01:13.97,Print,,0,0,0,,{\an7\pos(1091,752)\p1\bord0\shad0\1c&H21180B&\1a&H2E&\fad(130,130)}m 24 0 b 37 0 48 11 48 24 48 37 37 48 24 48 11 48 0 37 0 24 0 11 11 0 24 0 m 24 6 b 14 6 6 14 6 24 6 34 14 42 24 42 34 42 42 34 42 24 42 14 34 6 24 6
+Dialogue: 6,0:01:06.89,0:01:13.97,Print,,0,0,0,,{\an7\pos(1093,754)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(130,130)}m 22 0 b 34 0 44 10 44 22 44 34 34 44 22 44 10 44 0 34 0 22 0 10 10 0 22 0 m 22 3 b 12 3 3 12 3 22 3 32 12 41 22 41 32 41 41 32 41 22 41 12 32 3 22 3
+Dialogue: 6,0:01:06.89,0:01:13.97,Print,,0,0,0,,{\an7\pos(1085,775)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:06.89,0:01:13.97,Print,,0,0,0,,{\an7\pos(1133,775)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:06.89,0:01:13.97,Print,,0,0,0,,{\an7\pos(1114,794)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 6,0:01:06.89,0:01:13.97,Print,,0,0,0,,{\an7\pos(1114,746)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 8,0:01:06.89,0:01:13.97,Print,,0,0,0,,{\an7\pos(1112,773)\p1\bord0\shad0\1c&HECF8FF&\1a&H00&\fad(110,110)}m 3 0 b 5 0 6 1 6 3 6 5 5 6 3 6 1 6 0 5 0 3 0 1 1 0 3 0
+Dialogue: 6,0:01:07.15,0:01:13.97,Print,,0,0,0,,{\an7\pos(922,678)\p1\bord0\shad0\1c&H21180B&\1a&H2E&\fad(130,130)}m 24 0 b 37 0 48 11 48 24 48 37 37 48 24 48 11 48 0 37 0 24 0 11 11 0 24 0 m 24 6 b 14 6 6 14 6 24 6 34 14 42 24 42 34 42 42 34 42 24 42 14 34 6 24 6
+Dialogue: 6,0:01:07.15,0:01:13.97,Print,,0,0,0,,{\an7\pos(924,680)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(130,130)}m 22 0 b 34 0 44 10 44 22 44 34 34 44 22 44 10 44 0 34 0 22 0 10 10 0 22 0 m 22 3 b 12 3 3 12 3 22 3 32 12 41 22 41 32 41 41 32 41 22 41 12 32 3 22 3
+Dialogue: 6,0:01:07.15,0:01:13.97,Print,,0,0,0,,{\an7\pos(916,701)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:07.15,0:01:13.97,Print,,0,0,0,,{\an7\pos(964,701)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:07.15,0:01:13.97,Print,,0,0,0,,{\an7\pos(945,720)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 6,0:01:07.15,0:01:13.97,Print,,0,0,0,,{\an7\pos(945,672)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 8,0:01:07.15,0:01:13.97,Print,,0,0,0,,{\an7\pos(943,699)\p1\bord0\shad0\1c&HECF8FF&\1a&H00&\fad(110,110)}m 3 0 b 5 0 6 1 6 3 6 5 5 6 3 6 1 6 0 5 0 3 0 1 1 0 3 0
+Dialogue: 6,0:01:07.41,0:01:13.97,Print,,0,0,0,,{\an7\pos(915,543)\p1\bord0\shad0\1c&H21180B&\1a&H2E&\fad(130,130)}m 24 0 b 37 0 48 11 48 24 48 37 37 48 24 48 11 48 0 37 0 24 0 11 11 0 24 0 m 24 6 b 14 6 6 14 6 24 6 34 14 42 24 42 34 42 42 34 42 24 42 14 34 6 24 6
+Dialogue: 6,0:01:07.41,0:01:13.97,Print,,0,0,0,,{\an7\pos(917,545)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(130,130)}m 22 0 b 34 0 44 10 44 22 44 34 34 44 22 44 10 44 0 34 0 22 0 10 10 0 22 0 m 22 3 b 12 3 3 12 3 22 3 32 12 41 22 41 32 41 41 32 41 22 41 12 32 3 22 3
+Dialogue: 6,0:01:07.41,0:01:13.97,Print,,0,0,0,,{\an7\pos(909,566)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:07.41,0:01:13.97,Print,,0,0,0,,{\an7\pos(957,566)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:07.41,0:01:13.97,Print,,0,0,0,,{\an7\pos(938,585)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 6,0:01:07.41,0:01:13.97,Print,,0,0,0,,{\an7\pos(938,537)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 8,0:01:07.41,0:01:13.97,Print,,0,0,0,,{\an7\pos(936,564)\p1\bord0\shad0\1c&HECF8FF&\1a&H00&\fad(110,110)}m 3 0 b 5 0 6 1 6 3 6 5 5 6 3 6 1 6 0 5 0 3 0 1 1 0 3 0
+Dialogue: 6,0:01:07.67,0:01:13.97,Print,,0,0,0,,{\an7\pos(789,220)\p1\bord0\shad0\1c&H21180B&\1a&H2E&\fad(130,130)}m 24 0 b 37 0 48 11 48 24 48 37 37 48 24 48 11 48 0 37 0 24 0 11 11 0 24 0 m 24 6 b 14 6 6 14 6 24 6 34 14 42 24 42 34 42 42 34 42 24 42 14 34 6 24 6
+Dialogue: 6,0:01:07.67,0:01:13.97,Print,,0,0,0,,{\an7\pos(791,222)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(130,130)}m 22 0 b 34 0 44 10 44 22 44 34 34 44 22 44 10 44 0 34 0 22 0 10 10 0 22 0 m 22 3 b 12 3 3 12 3 22 3 32 12 41 22 41 32 41 41 32 41 22 41 12 32 3 22 3
+Dialogue: 6,0:01:07.67,0:01:13.97,Print,,0,0,0,,{\an7\pos(783,243)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:07.67,0:01:13.97,Print,,0,0,0,,{\an7\pos(831,243)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:07.67,0:01:13.97,Print,,0,0,0,,{\an7\pos(812,262)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 6,0:01:07.67,0:01:13.97,Print,,0,0,0,,{\an7\pos(812,214)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 8,0:01:07.67,0:01:13.97,Print,,0,0,0,,{\an7\pos(810,241)\p1\bord0\shad0\1c&HECF8FF&\1a&H00&\fad(110,110)}m 3 0 b 5 0 6 1 6 3 6 5 5 6 3 6 1 6 0 5 0 3 0 1 1 0 3 0
+Dialogue: 6,0:01:07.93,0:01:13.97,Print,,0,0,0,,{\an7\pos(1427,306)\p1\bord0\shad0\1c&H21180B&\1a&H2E&\fad(130,130)}m 24 0 b 37 0 48 11 48 24 48 37 37 48 24 48 11 48 0 37 0 24 0 11 11 0 24 0 m 24 6 b 14 6 6 14 6 24 6 34 14 42 24 42 34 42 42 34 42 24 42 14 34 6 24 6
+Dialogue: 6,0:01:07.93,0:01:13.97,Print,,0,0,0,,{\an7\pos(1429,308)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(130,130)}m 22 0 b 34 0 44 10 44 22 44 34 34 44 22 44 10 44 0 34 0 22 0 10 10 0 22 0 m 22 3 b 12 3 3 12 3 22 3 32 12 41 22 41 32 41 41 32 41 22 41 12 32 3 22 3
+Dialogue: 6,0:01:07.93,0:01:13.97,Print,,0,0,0,,{\an7\pos(1421,329)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:07.93,0:01:13.97,Print,,0,0,0,,{\an7\pos(1469,329)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 12 0 12 2 0 2 0 0
+Dialogue: 6,0:01:07.93,0:01:13.97,Print,,0,0,0,,{\an7\pos(1450,348)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 6,0:01:07.93,0:01:13.97,Print,,0,0,0,,{\an7\pos(1450,300)\p1\bord0\shad0\1c&HECF8FF&\1a&H0D&\fad(120,120)}m 0 0 l 2 0 2 12 0 12 0 0
+Dialogue: 8,0:01:07.93,0:01:13.97,Print,,0,0,0,,{\an7\pos(1448,327)\p1\bord0\shad0\1c&HECF8FF&\1a&H00&\fad(110,110)}m 3 0 b 5 0 6 1 6 3 6 5 5 6 3 6 1 6 0 5 0 3 0 1 1 0 3 0
+Dialogue: 3,0:01:11.00,0:01:13.00,Print,,0,0,0,,{\an7\move(1678,132,238,132)\p1\bord0\shad0\1c&H9FD7FF&\1a&H08&}m 0 0 l 4 0 4 810 0 810 0 0
+Dialogue: 7,0:01:06.13,0:01:09.10,Print,,0,0,0,,{\an5\pos(960,1003)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&HECF8FF&\1a&H00&\fad(126,126)\3c&H140800&\3a&H87&\bord1.15\blur2.3\shad0}从南门到塔尖，在航拍画面上选取七个对位点
+Dialogue: 7,0:01:09.20,0:01:11.60,Print,,0,0,0,,{\an5\pos(960,1003)\fnMicrosoft YaHei\fs52\b500\fsp1.9\1c&HECF8FF&\1a&H00&\fad(126,126)\3c&H140800&\3a&H87&\bord1.15\blur2.3\shad0}微调相机的位置、朝向和焦距
+Dialogue: 7,0:01:11.72,0:01:14.96,Print,,0,0,0,,{\an5\pos(960,1003)\fnMicrosoft YaHei\fs50\b500\fsp1.9\1c&HECF8FF&\1a&H00&\fad(126,126)\3c&H140800&\3a&H87&\bord1.15\blur2.3\shad0}画面偏差的中位数从 23.7 像素降到 4.1 像素
+Dialogue: 5,0:01:15.02,0:01:17.94,Print,,0,0,0,,{\an7\pos(88,70)\p1\bord0\shad0\1c&H6FB2FF&\1a&H00&\fad(180,180)}m 0 0 l 6 0 6 37 0 37 0 0
+Dialogue: 7,0:01:15.02,0:01:17.94,Print,,0,0,0,,{\an4\pos(112,89)\fnConsolas\fs38\b700\fsp0\1c&HECF8FF&\1a&H00&\fad(180,180)}08
+Dialogue: 7,0:01:15.02,0:01:17.94,Print,,0,0,0,,{\an4\pos(174,88)\fnMicrosoft YaHei\fs42\b700\fsp1.25\1c&HECF8FF&\1a&H00&\fad(180,180)}镜头编排
+Dialogue: 7,0:01:15.17,0:01:17.94,Print,,0,0,0,,{\an6\pos(1832,89)\fnConsolas\fs35\b500\fsp1\1c&HD2CDBC&\1a&H00&\fad(170,170)}384 FRAMES    /    24 FPS
+Dialogue: 7,0:01:15.04,0:01:17.94,Print,,0,0,0,,{\an4\move(94,885,94,877,0,460)\fnConsolas\fs36\b600\fsp0\1c&H6FB2FF&\1a&H00&\fad(188,188)}01
+Dialogue: 7,0:01:15.06,0:01:17.94,Print,,0,0,0,,{\an4\move(162,885,162,877,0,460)\fnMicrosoft YaHei\fs37\b500\fsp1\1c&HECF8FF&\1a&H00&\fad(188,188)}越过南门
+Dialogue: 7,0:01:15.12,0:01:17.94,Print,,0,0,0,,{\an4\move(446,885,446,877,0,460)\fnConsolas\fs36\b600\fsp0\1c&H6FB2FF&\1a&H00&\fad(188,188)}02
+Dialogue: 7,0:01:15.14,0:01:17.94,Print,,0,0,0,,{\an4\move(514,885,514,877,0,460)\fnMicrosoft YaHei\fs37\b500\fsp1\1c&HECF8FF&\1a&H00&\fad(188,188)}掠过水池
+Dialogue: 7,0:01:15.21,0:01:17.94,Print,,0,0,0,,{\an4\move(798,885,798,877,0,460)\fnConsolas\fs36\b600\fsp0\1c&H6FB2FF&\1a&H00&\fad(188,188)}03
+Dialogue: 7,0:01:15.23,0:01:17.94,Print,,0,0,0,,{\an4\move(866,885,866,877,0,460)\fnMicrosoft YaHei\fs37\b500\fsp1\1c&HECF8FF&\1a&H00&\fad(188,188)}贴近湖面
+Dialogue: 7,0:01:15.30,0:01:17.94,Print,,0,0,0,,{\an4\move(1150,885,1150,877,0,460)\fnConsolas\fs36\b600\fsp0\1c&H6FB2FF&\1a&H00&\fad(188,188)}04
+Dialogue: 7,0:01:15.32,0:01:17.94,Print,,0,0,0,,{\an4\move(1218,885,1218,877,0,460)\fnMicrosoft YaHei\fs37\b500\fsp1\1c&HECF8FF&\1a&H00&\fad(188,188)}飞越红瓦
+Dialogue: 7,0:01:15.38,0:01:17.94,Print,,0,0,0,,{\an4\move(1502,885,1502,877,0,460)\fnConsolas\fs36\b600\fsp0\1c&H6FB2FF&\1a&H00&\fad(188,188)}05
+Dialogue: 7,0:01:15.40,0:01:17.94,Print,,0,0,0,,{\an4\move(1570,885,1570,877,0,460)\fnMicrosoft YaHei\fs37\b500\fsp1\1c&HECF8FF&\1a&H00&\fad(188,188)}回望全校
+Dialogue: 7,0:01:15.16,0:01:17.94,Print,,0,0,0,,{\an5\pos(960,989)\fnMicrosoft YaHei\fs47\b500\fsp1.9\1c&HECF8FF&\1a&H00&\fad(126,126)\3c&H140800&\3a&H87&\bord1.15\blur2.3\shad0}用五个镜头，带你飞过秋天的校园
+Dialogue: 4,0:01:34.03,0:01:35.95,Print,,0,0,0,,{\an7\pos(900,558)\p1\bord0\shad0\1c&H6FB2FF&\1a&H08&\fad(175,315)}m 0 0 l 120 0 120 4 0 4 0 0
+Dialogue: 7,0:01:34.05,0:01:35.95,Print,,0,0,0,,{\an5\move(960,463,960,454,0,460)\fnSource Han Serif SC Heavy\fs102\b900\fsp10\1c&HECF8FF&\1a&H00&\fad(189,336)}秋在一中
+Dialogue: 7,0:01:34.13,0:01:35.94,Print,,0,0,0,,{\an5\pos(960,633)\fnMicrosoft YaHei\fs38\b500\fsp3\1c&HD2CDBC&\1a&H00&\fad(210,328)}山东省平度第一中学    /    BLENDER  ·  CYCLES

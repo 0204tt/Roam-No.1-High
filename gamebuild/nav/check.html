@@ -1,0 +1,22 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0}canvas{width:100vw;height:100vh}</style>
+<script src=../../Walk/engine.js></script>
+<script src=../../Walk/maps.js></script>
+<script src=../../Walk/campus.js></script>
+<script src=../../Walk/nav.js></script>
+<script src=../../Walk/grove.js></script>
+<script src=../../Walk/stage.js></script>
+<script src=../../Walk/play.js></script>
+<script src=../../Walk/race.js></script>
+<body><canvas></canvas><script>
+var res,s,finished=0;
+openCampus(document.querySelector('canvas'),()=>{},true).then(ss=>{s=ss;startup()});
+function startup(){
+ Sprint.start(s.scene,x=>{res=x;finished++});draw(0)
+}
+function draw(m){
+ const {x,y}=Sprint.spot;
+ s.camera.position.set(x,1.79,-y+m);s.camera.lookAt(x,1.05,-y+m+7);
+ s.draw(4,.02);
+}
+function frame(t,m){Sprint.update(t,Sprint.spot.x,Sprint.spot.y-m)}
+</script>

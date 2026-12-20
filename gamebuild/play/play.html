@@ -1,0 +1,18 @@
+<!doctype html><meta charset='utf-8'><style>body{margin:0;background:skyblue}canvas{display:block}</style><script src=three.js></script><script src=../../Walk/play.js></script><body><script>
+const T=THREE,scene=new T.Scene(),camera=new T.PerspectiveCamera(75,innerWidth/innerHeight,.1,1000),renderer=new T.WebGLRenderer({antialias:true});
+renderer.setSize(innerWidth,innerHeight);document.body.appendChild(renderer.domElement);
+scene.background=new T.Color(0x93bcd1);
+let hemi=new T.HemisphereLight(0xfffaff,0xb1aaa3,1.7);
+let light=new T.DirectionalLight(0xffffff,2.25);light.position.set(-.68,1,.5);
+scene.add(hemi);scene.add(light);
+function object(mesh,color,x,y,z,a=0){
+ const obj=new T.Mesh(mesh,new T.MeshStandardMaterial({color}));obj.position.set(x+Hoops.spot.x,y+.136,z-Hoops.spot.y);obj.rotation.x=a;scene.add(obj);
+}
+object(new T.PlaneGeometry(100,100),0x479881,0,0,0,-Math.PI/2);
+object(new T.TorusGeometry(.232,.013,6,16),0xd8501a,0,3.05,4.225,-Math.PI/2);
+object(new T.BoxGeometry(1.81,1.059,.055),0xc0cfcb,0,3.4295,4.60);
+object(new T.BoxGeometry(.1,3.12,.09),0x28604d,0,1.56,4.78);
+Hoops.start(scene,camera,console.log,console.log);
+function paint(){renderer.render(scene,camera);}
+paint();
+</script>

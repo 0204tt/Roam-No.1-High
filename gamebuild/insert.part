@@ -1,0 +1,1 @@
+    case 'food':lunch();reward(p);break;

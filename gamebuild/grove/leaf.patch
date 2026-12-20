@@ -1,0 +1,45 @@
+  function foliageMask(){
+    // Make two tiny cutouts for the decimated sprays. Bark samples the reserved white swatch.
+    const mask=document.createElement('canvas');
+    mask.width=512;mask.height=256;
+    let ctx=mask.getContext('2d');
+    ctx.fillStyle='#ffffff';ctx.fillRect(0,0,20,20);
+    function lance(x0,y0,x1,y1,w,col){
+      let dx=x1-x0,dy=y1-y0,d=Math.sqrt(dx*dx+dy*dy)+.0001,ox=-dy*w/d,oy=dx*w/d;
+      ctx.fillStyle=col;
+      ctx.beginPath();ctx.moveTo(x0,y0);
+      ctx.bezierCurveTo(x0+dx*.25+ox,y0+dy*.25+oy,x0+dx*.39+ox,y0+dy*.39+oy,x1,y1);
+      ctx.bezierCurveTo(x0+dx*.43-ox,y0+dy*.43-oy,x0+dx*.20-ox*.69,y0+dy*.20-oy*.69,x0,y0);
+      ctx.fill();
+    }
+    for(let k=0;k<2;k++){
+      let x=128+256*k;
+      ctx.beginPath();ctx.moveTo(x,256);ctx.lineTo(x,8);ctx.strokeStyle='#e1c495';ctx.lineWidth=3;ctx.stroke();
+      if(k===0){
+        for(let sign of [-1,1]){
+          lance(x,211,x+sign*111,136,38,'#c0c5a7');
+          lance(x,162,x+sign*98,104,35,'#dddac2');
+          lance(x,114,x+sign*75,71,29,'#f4f1e1');
+          lance(x,67,x+sign*27,43,15,'#dfddc8');
+        }
+        lance(x,235,x,4,60,'#fbfbef');
+        for(let i=0;i<10;i++){
+          const y=216-i*17,w=Math.sin((i+1)*Math.PI/12)*54;
+          for(let sign of [-1,1])lance(x,y,x+w*sign,y-39,2,'#d6caab');
+        }
+      } else {
+        for(let i=0;i<18;i++){
+          const y=245-12.77*i,w=20+104*Math.sin((i+.2)*Math.PI/18);
+          for(let sign of [-1,1]){
+            const dx=sign*w*(.94+Math.sin(i*17+sign)*.18);
+            const dy=17+20*Math.cos(i*.28+sign*.9);
+            lance(x,y,x+dx,y-dy,9+5*Math.sin(i*.7),['#f3eeea','#d5d3c7','#fffcf1'][i%3]);
+            lance(x+dx*.38,y-.38*dy,x+dx*.77,y-18-dy*.96,5,'#ecebdb');
+          }
+        }
+        lance(x,90,x,0,13,'#f9f2e3');
+      }
+    }
+    const map=new T.CanvasTexture(mask);map.colorSpace=T.SRGBColorSpace;return map;
+  }
+  const nearMat=new T.MeshLambertMaterial({map:foliageMask(),alphaTest:.32,side:T.DoubleSide});

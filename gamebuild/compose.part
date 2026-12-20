@@ -1,0 +1,80 @@
+ // Fine mode: contact shadows from the local depth buffer. Screen footprint stays
+ // bounded as the camera approaches the ground, with no temporal grain or ghosting.
+ const size=new T.Vector2(),depth=new T.DepthTexture(1,1,T.UnsignedIntType);
+ const beauty=new T.WebGLRenderTarget(1,1,{depthTexture:depth,samples:Math.min(4,renderer.capabilities.maxSamples),colorSpace:T.SRGBColorSpace});
+ const passCam=new T.OrthographicCamera(-1,1,1,-1,0,1),pass=new T.Scene();
+ const uniforms={
+   picture:{value:beauty.texture},zMap:{value:depth},sz:{value:size},invP:{value:camera.projectionMatrixInverse},
+   sunV:{value:new V()},warmth:{value:0},outside:{value:1}
+ };
+ const film=new T.ShaderMaterial({depthTest:false,depthWrite:false,uniforms,
+ vertexShader:`
+ varying vec2 u;
+ void main(){u=uv; gl_Position=vec4(position.xy,0.,1.);}`,
+ fragmentShader:`
+ uniform sampler2D picture,zMap;
+ uniform mat4 invP;
+ uniform vec2 sz;
+ uniform float warmth,outside;
+ uniform vec3 sunV;
+ varying vec2 u;
+ vec3 camPoint(vec2 uv){
+   float d=texture2D(zMap,uv).x;
+   vec4 h=invP*vec4(uv*2.-1.,d*2.-1.,1.);
+   return h.xyz/h.w;
+ }
+ vec3 slope(vec2 du,vec3 p){
+   vec3 a=camPoint(u+du)-p,b=p-camPoint(u-du);
+   return abs(a.z)<abs(b.z)?a:b;
+ }
+ float occlusion(vec3 p){
+   vec2 px=1./sz;
+   vec3 n=normalize(cross(slope(vec2(px.x,0.),p),slope(vec2(0.,px.y),p)));
+   float metres=max(.00025,-p.z*2.*invP[1][1]*px.y);
+   float radius=clamp(.54-.036*p.z,.55,2.7);
+   float span=clamp(radius/metres,3.,48.);
+   float a=6.283185*fract(52.982*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));
+   vec2 dir=vec2(cos(a),sin(a));
+   float o=0.;
+   for(int k=0;k<16;k++){
+     float t=(float(k)+.5)*.0625;
+     vec2 uv=u+round(dir*(1.5+span*t*t))*px;
+     vec3 delta=camPoint(uv)-p;
+     float d2=max(dot(delta,delta),.0000001);
+     float cosine=(dot(n,delta)-(.002+.24*metres))*inversesqrt(d2);
+     o+=max(cosine-.055,0.)*max(1.-d2/(radius*radius),0.);
+     dir=mat2(-.737369,.67549,-.67549,-.737369)*dir;
+   }
+   return min(.52,.128*o)*(1.-smoothstep(42.,134.,-p.z));
+ }
+ void main(){
+   vec3 c=texture2D(picture,u).rgb;
+   vec3 p=camPoint(u);
+   if(p.z> -134.)c*=1.-occlusion(p)*vec3(.98,.96,.91);
+   // Gentle shoulder, soft daylight contrast and a warm scattering lobe in the sunset sky.
+   c=max((c-.185)*1.053+.185,0.);
+   c=mix(c,vec3(dot(c,vec3(.2126,.7152,.0722))),.041);
+   if(outside>.5){
+      float a=clamp(dot(normalize(p),sunV),0.,1.);
+      float haze=smoothstep(7.,160.,-p.z);
+      c+=vec3(1.,.68,.38)*(.064+.39*warmth)*(pow(a,16.)*.55+pow(a,260.))*(.06+.94*haze);
+      if(p.z< -1200.) c+=vec3(1.,.91,.66)*smoothstep(.99948,.99989,a)*warmth;
+   }
+   vec2 v=u-.5;
+   c*=1.-.23*dot(v,v);
+   gl_FragColor=vec4(c,1.);
+   #include <colorspace_fragment>
+ }`});
+ const quad=new T.Mesh(new T.PlaneGeometry(2,2),film);quad.frustumCulled=false;pass.add(quad);
+ function compose(world){
+   if(quiet){renderer.render(world,camera);return}
+   renderer.getDrawingBufferSize(size);
+   beauty.setSize(size.x,size.y);
+   uniforms.outside.value=world===scene?1:0;
+   uniforms.warmth.value=setting===1?1:setting===2?.38:0;
+   camera.updateMatrixWorld();
+   uniforms.sunV.value.copy(angle).transformDirection(camera.matrixWorldInverse);
+   renderer.setRenderTarget(beauty);
+   renderer.render(world,camera);
+   renderer.setRenderTarget(null);renderer.render(pass,passCam);
+ }
