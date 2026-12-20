@@ -7,7 +7,7 @@
 <p align="center"><strong>还原母校平度一中，带你以第一/三人称走进校园</strong></p>
 
 <p align="center">
-  <a href="https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Roam-No.1-High-v1.0.0-win-x64.exe"><strong>下载 Windows 版</strong></a>　·　<a href="https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Roam-No.1-High-v1.0.0.html">下载离线网页版</a>　·　<a href="https://github.com/0204tt/Roam-No.1-High/releases/tag/v1.0.0">v1.0.0 发行说明</a>
+  <a href="https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Roam-No.1-High-v1.0.0-win-x64.exe"><strong>Windows 版（EXE）</strong></a>　·　<a href="https://github.com/0204tt/Roam-No.1-High/releases/download/v1.0.0/Roam-No.1-High-v1.0.0.html"><strong>离线网页版（HTML）</strong></a>　·　<a href="https://github.com/0204tt/Roam-No.1-High/archive/refs/heads/main.zip">完整项目（ZIP）</a>　·　<a href="https://github.com/0204tt/Roam-No.1-High/releases/tag/v1.0.0">v1.0.0 发行说明</a>
 </p>
 
 ![《漫游一中》开场画面：从空中俯瞰平度一中](docs/images/campus.png)
@@ -41,6 +41,8 @@
 ![校园地图与手记：在 56 个互动点中选择目的地，查看已收集的印章](docs/images/map.png)
 
 ## 怎么开始？
+
+只想玩，下载上方的 EXE 或 HTML，任选一个即可。想连源码一起保存，点「完整项目（ZIP）」或 **Code → Download ZIP**，解压后打开根目录里的 `漫游一中.exe` 或 `漫游一中.html`，无需重新打包。
 
 | 版本 | 打开方式 |
 | --- | --- |

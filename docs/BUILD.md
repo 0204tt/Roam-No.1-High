@@ -1,6 +1,6 @@
 # 从源码运行与打包
 
-如果只想逛校园，请在 [v1.0.0 发行页](https://github.com/0204tt/Roam-No.1-High/releases/tag/v1.0.0) 的 Assets 中选一个文件下载。Windows 版与 HTML 版都可以离线游玩。
+主分支根目录已包含两个离线成品：`漫游一中.exe` 和 `漫游一中.html`。解压项目后任选一个打开即可，也可在 [v1.0.0 发行页](https://github.com/0204tt/Roam-No.1-High/releases/tag/v1.0.0) 单独下载。下面的构建命令会更新根目录中对应的成品，仅修改游戏时需要运行。
 
 ## 浏览器调试
 

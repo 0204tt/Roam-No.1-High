@@ -2,3 +2,5 @@
 *.png binary
 *.jpg binary
 *.ico binary
+/漫游一中.exe binary
+/漫游一中.html binary linguist-generated=true
